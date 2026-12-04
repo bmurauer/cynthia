@@ -50,7 +50,7 @@
 		)
 		(capping no)
 		(filling no)
-		(aux_axis_origin 115 65)
+		(aux_axis_origin 114.25 50.75)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -7212,6 +7212,17 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(gr_rect
+		(start 114.25 50.75)
+		(end 143.75 179.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "c9a1789c-7c2e-44c0-a12a-8d054539dcf0")
 	)
 	(gr_rect
 		(start 115 65)
