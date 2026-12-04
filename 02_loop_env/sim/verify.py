@@ -34,13 +34,13 @@ def cv_table():
 
 
 def loop_corners():
-    print("Loop mode worst-case corners (OTA offset, rails, op-amp swing)")
+    print("Loop mode worst-case corners (OTA offset, rails, op-amp swing: TL072H and non-H)")
     stalls = 0
     for shape in [0, 1]:
         for x in [0, 0.5]:
             for vos in [-4e-3, 4e-3]:
                 for vp in [11.0, 11.5, 12.0]:
-                    for headroom in [1.6, 2.2]:
+                    for headroom in [0.2, 0.5, 1.6, 2.2]:
                         est = est_time(x) * (3.5 if shape == 0 else 1) * 2
                         tstop = est * 8
                         r = sim(tstop, tstop / 40000, TG=1e3, TP=2e3, MODE=1, XA=x, XR=x,

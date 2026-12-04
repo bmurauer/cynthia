@@ -37,7 +37,7 @@
   \draw (s.+) -- ++(-0.8,0) coordinate (th);
   \draw (th) to[R, l_=R7 47\,k$\Omega$, *-] ++(-2.6,0) node[ground]{};
   \draw (th) -- ++(0,1.3) coordinate (th2) to[R, l_=R6 160\,k$\Omega$, *-] ++(-2.6,0) node[left]{+12\,V};
-  \draw (th2) -- ++(0,1.3) coordinate (th3) to[R, l=R10 150\,k$\Omega$] (th3 -| s.out) -- (s.out);
+  \draw (th2) -- ++(0,1.3) coordinate (th3) to[R, l=R10 180\,k$\Omega$] (th3 -| s.out) -- (s.out);
   \draw (s.-) -- ++(-0.8,0) coordinate (x);
   \draw (x) to[R, l=R9 10\,k$\Omega$, *-] ++(-2.6,0) node[left]{CAP\_BUFFERED};
   \draw (x) -- ++(0,-1.6) to[R, l=R8 10\,k$\Omega$] ++(-2.6,0) to[D, l=D3, invert] ++(-2.0,0) coordinate (pbin);

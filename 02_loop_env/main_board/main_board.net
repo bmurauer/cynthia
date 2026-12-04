@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/benjamin/git/cynthia/02_loop_env/main_board/main_board.kicad_sch")
-		(date "2026-11-22T17:30:56")
+		(date "2026-12-04T21:51:52")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -11,7 +11,7 @@
 			(title_block
 				(title "#02: Loop Env - Main Board")
 				(company "Benjamin Murauer")
-				(rev "1")
+				(rev "1.1")
 				(date "2026-10-30")
 				(source "main_board.kicad_sch")
 				(comment
@@ -1959,7 +1959,7 @@
 		)
 		(comp
 			(ref "R10")
-			(value "150k")
+			(value "180k")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
 			(fields
@@ -3652,8 +3652,8 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "9789aae7-6537-4df7-93ec-02de2ff6dbf6" "d6b173ad-a42f-4f7d-b528-41e3016a7723"
-				"e0c10681-68bc-4c05-a165-bab6cb12310e" "4260c940-7069-4345-8c61-0090107651a6"
+			(tstamps "e0c10681-68bc-4c05-a165-bab6cb12310e" "d6b173ad-a42f-4f7d-b528-41e3016a7723"
+				"9789aae7-6537-4df7-93ec-02de2ff6dbf6" "4260c940-7069-4345-8c61-0090107651a6"
 				"11ae818e-aab3-49ce-ac6b-daf35d0853b2"
 			)
 			(units
@@ -3771,7 +3771,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ca86aa7a-b781-4d07-98d0-9839ac312dfe" "9863b35a-ae83-466f-84f6-ee49f8d45a3f"
+			(tstamps "9863b35a-ae83-466f-84f6-ee49f8d45a3f" "ca86aa7a-b781-4d07-98d0-9839ac312dfe"
 				"8eb8b8d6-f365-44ec-bf63-e27449cc22b5"
 			)
 			(units
@@ -3987,48 +3987,33 @@
 	)
 	(groups
 		(group
-			(name "eurorack 10pin header")
-			(uuid "/15499cf7-db8e-4d73-9d17-f9d46413d712")
-			(lib_id "cynthia:eurorack 10pin header")
-			(members)
-		)
-		(group
 			(name "Eurorack Power Header")
 			(uuid "/68bb4e44-5640-4921-b391-076bb03da524")
 			(lib_id "cynthia:Eurorack Power Header")
 			(members
 				(member
+					(uuid "/fe7ad396-d6be-4bf4-a1fb-c0319b0046c7")
+				)
+				(member
 					(uuid "/9ecc636c-7b7d-4528-a17e-6436999a8a99")
-				)
-				(member
-					(uuid "/c4685c25-c1dc-4178-85ec-7bc85a5352b1")
-				)
-				(member
-					(uuid "/83f4b4f2-8503-4472-b237-0c008a9e337f")
-				)
-				(member
-					(uuid "/91ffda85-863e-44e9-a936-70a5813bc815")
-				)
-				(member
-					(uuid "/6f5aab91-dec9-443b-b595-d8333e20f8f0")
-				)
-				(member
-					(uuid "/9b9d683e-ad51-4a49-8772-0288642e220b")
-				)
-				(member
-					(uuid "/f91fe442-1276-4db0-8d94-b573917cf59c")
-				)
-				(member
-					(uuid "/76451139-2229-4d08-8e5a-a5703a4b1890")
 				)
 				(member
 					(uuid "/3d1a4769-8a36-4679-accd-2d9202ad4cf5")
 				)
 				(member
-					(uuid "/fe7ad396-d6be-4bf4-a1fb-c0319b0046c7")
+					(uuid "/400aa32a-c1ef-4606-aa85-2670797a7639")
 				)
 				(member
-					(uuid "/9a2a8315-51d7-4329-91e1-c35808f41992")
+					(uuid "/6f5aab91-dec9-443b-b595-d8333e20f8f0")
+				)
+				(member
+					(uuid "/91ffda85-863e-44e9-a936-70a5813bc815")
+				)
+				(member
+					(uuid "/9b9d683e-ad51-4a49-8772-0288642e220b")
+				)
+				(member
+					(uuid "/c4685c25-c1dc-4178-85ec-7bc85a5352b1")
 				)
 				(member
 					(uuid "/0b5ada2d-b62d-4faf-ac83-6402040be36d")
@@ -4037,7 +4022,16 @@
 					(uuid "/65d17fcb-5325-4ea6-a51e-9b38a38e0aa5")
 				)
 				(member
-					(uuid "/400aa32a-c1ef-4606-aa85-2670797a7639")
+					(uuid "/f91fe442-1276-4db0-8d94-b573917cf59c")
+				)
+				(member
+					(uuid "/76451139-2229-4d08-8e5a-a5703a4b1890")
+				)
+				(member
+					(uuid "/9a2a8315-51d7-4329-91e1-c35808f41992")
+				)
+				(member
+					(uuid "/83f4b4f2-8503-4472-b237-0c008a9e337f")
 				)
 			)
 		)

@@ -129,6 +129,10 @@ Lessons from the first batch of eurorack PCBs (#05 rev1), to keep in mind for ev
   the right part. Their input range reaches from (V-)+1.5V up to V+, the output swings to within about 0.2V
   of the rails, and they don't reverse phase. The old TL07x die is only guaranteed to about 4V from the rails
   and can flip its output to the opposite rail when an input goes too far negative.
+  The through-hole TL07x stock used on breadboards is the old die, though. Anything that depends on the
+  op-amp's output swing (a Schmitt trigger with hysteresis from the output, clipping levels) passes on the
+  breadboard and can fail on the PCB, so simulate it with both swings. On #02 rev1, the loop comparator's
+  lower threshold dropped below 0V with the TL072H and loop mode stalled.
 
 ### Releasing a board revision
 
@@ -139,6 +143,24 @@ Lessons from the first batch of eurorack PCBs (#05 rev1), to keep in mind for ev
 - Commit the exact state that is sent to the fab, including the Gerbers, and tag that commit as
   `<module>-rev<N>` (e.g. `05-rev1`). Start the next revision from that tag, so the ordered version can
   always be recovered.
+- Export the schematic of every board as a PDF into its `pcb/` folder, named `<prefix>_rev<N>_schematic.pdf`
+  like the order zip next to it (e.g. `02_loop_env/main_board/pcb/02_main_rev1_schematic.pdf`), and commit it
+  together with the Gerbers before tagging. Then the schematic for soldering an older board is at hand without
+  checking out its tag:
+  `kicad-cli sch export pdf <board>.kicad_sch -o pcb/<prefix>_rev<N>_schematic.pdf`
+- **Major and minor revisions.** A change that needs new PCBs (footprint, routing, holes, silkscreen) is a
+  new major revision (`rev2`). A change of parts or values on the same PCB is a minor revision (`rev1.1`):
+  - Change the schematic, set the title block revision (and date) to `1.1`, export the netlist and the
+    schematic PDF (`pcb/<prefix>_rev1.1_schematic.pdf`, next to the rev1 one). Gerbers and the PCB revision
+    on the silkscreen stay at rev1.
+  - Update the PCB from the schematic (F8) so it stays in sync for the next major revision, but don't
+    re-export the Gerbers.
+  - Commit and tag `<module>-rev1.1`. Rework the existing boards and write "1.1" next to the silkscreen revision.
+  - Record it in the module README's "Revisions" table: what changed, which boards, and the rework.
+  - Footprint assignments live in the schematic, so a footprint fix changes the schematic too. Every change
+    that needs new boards is a major revision of both schematic and PCB; don't track them separately.
+  - Boards of a split module keep their own revision (a #02 rev1.1 main board runs with a rev1 control board);
+    the module tag carries the highest one.
 
 ### Bring-up
 

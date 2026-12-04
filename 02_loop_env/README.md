@@ -28,7 +28,7 @@ I want to keep this part analog, and not rely on a MCU to perform fancy things.
 
 ## Design (rev 2): LM13700 slew core
 
-Status: designed, simulated (behavioural OTA model) and fully breadboarded (gate and loop mode); rev 1 PCBs ordered (tag `02-rev1`). See `STATUS.md`.
+Status: designed, simulated (behavioural OTA model) and fully breadboarded (gate and loop mode); rev 1 PCBs built, in bring-up (tag `02-rev1`, see [Rev 1 bring-up](#rev-1-bring-up)). See `STATUS.md`.
 Replaces the rev 1 experiment (RC timing with switched transistor current sources for linear mode).
 
 ### Principle
@@ -94,40 +94,66 @@ ICs: main U1 LM13700 (one half used, second half spare, e.g. for a VCA later), m
 ![output stage](drawings/tikz/output.svg)
 
 - RV4's wiper is tied to the U1 pin-2 end (control board), so a lifted wiper fails safe at maximum gain (2.0) instead of opening the feedback loop.
-- Gain 1.0..2.0: gate-mode hold 4.6..9.1V; inverted output 0..−9.1V.
+- Gain 1.0..2.0: gate-mode hold 5.1..10.1V; inverted output 0..−10.1V (TL072H; with non-H op-amps the hold was 4.6..9.1V).
 
 #### Logic
 ![logic](drawings/tikz/logic.svg)
 
 - R5 gives U2B hysteresis so slow or noisy gate edges cannot retrigger.
+- U2A's lower threshold is the difference of two nearly equal currents (R6 from +12V, R10 from U2A's low output),
+  so it depends on how close U2A swings to −12V. It must stay above 0V, because the clamp never lets the cap go below 0V.
+  R10 is **180k** since rev 1.1 (rev 1: 150k, see [Revisions](#revisions)). With 150k and a TL072H (output ≈0.2V from the rails), the threshold sits at
+  ≈ −130mV (measured) and loop mode stalls after one cycle; the breadboard used a non-H TL072 (≈1.6–2.2V headroom) and hid this.
 - D3 makes the gate forcing one-way: without it, a low gate would drag U2A(−) below the lower threshold and fire EOC at the start of the release.
 - Pluck (gate-to-trigger) would be a modification of the gate input, not of the core.
 
 ### Simulated performance
 Simulation files are in [`sim/`](sim/) (`python3 sim/verify.py`, needs ngspice + numpy + matplotlib).
-The LM13700 is a behavioural model (tanh law + input bias + offset); TL074 swing is idealised.
+The LM13700 is a behavioural model (tanh law + input bias + offset); TL072 swing is idealised: default 0.2V from the rails (TL072H, as on the PCB).
 
 | | linear (shape CW) | exponential (shape CCW) |
 |---|---|---|
-| fastest attack / release (pot CCW) | 1.1 ms | 2.7 ms |
-| pot at 50% | 88 ms | 225 ms |
-| slowest (pot CW) | 14.6 s | ~37 s |
+| fastest attack / release (pot CCW) | 1.1 ms | 2.2 ms |
+| pot at 50% | 88 ms | 181 ms |
+| pot at 80% | 1.7 s | 3.6 s |
+| slowest (pot CW) | 14.5 s | ~30 s |
 
 - CV: +1V ≈ 2.8× faster; ±5V spans 0.8ms .. 16s at pot 50%
 - CV overdrive (+12V CV, pot CCW, rails 11-12V): I_ABC stays ≤1.55mA
-- Gate mode: rests at exactly 0V, holds at ≈9.1V while gate is high (LEVEL at max; all output voltages in this section are at max LEVEL)
-- Loop mode: ≈0.2-0.5V .. 8V; never stalled over 48 corners of OTA offset (±4mV, datasheet max), rails (11.0-12.0V) and op-amp swing
+- Gate mode: rests at exactly 0V, holds at ≈10.1V (9.7..10.6V over rails 11..12V) while gate is high (LEVEL at max; all output voltages in this section are at max LEVEL)
+- Loop mode: ≈0.45-1.2V .. 7.2-8.6V; never stalled over 96 corners of OTA offset (±4mV, datasheet max), rails (11.0-12.0V) and op-amp headroom (0.2/0.5V TL072H, 1.6/2.2V non-H)
 
 ![shape pot sweep](sim/shapes.png)
 
 ![timing diagram](sim/timing.png)
 
 ### Known trade-offs
-- At the same knob position, exponential mode is ~2.6× slower than linear.
+- At the same knob position, exponential mode is ~2.1× slower than linear.
 - Fully exponential curves start with a slight shoulder (the OTA's tanh) before the exponential tail.
-- Gate-mode hold (~9.1V at max LEVEL) is deliberately above the loop peak (8V): the gap absorbs worst-case OTA offset so loop mode cannot stall.
+- Gate-mode hold (~10.1V at max LEVEL) is deliberately above the loop peak (≤8.6V): the gap absorbs worst-case OTA offset so loop mode cannot stall.
 - Loop mode does not reach exactly 0V at the bottom.
 - BCM857BS is SOT-363 (0.65mm pitch): needs a breakout adapter on the breadboard. Two loose BC857/BC557 work for a breadboard test, but their I_S mismatch shifts the whole time range and they drift with temperature.
+
+### Rev 1 bring-up
+Built 2026-12-04, PCB U2–U4 and control U1 are TL072H (the breadboard used non-H TL072).
+
+| Observation | Cause | Fix |
+|---|---|---|
+| Loop mode stalls: one cycle, then output 0V. U2 pin 3 at −130mV | U2A lower threshold below 0V with the TL072H's near-rail swing (see Logic) | R10 150k → 180k (rev 1.1). Loop mode verified at both SHAPE ends and with #05 |
+| Gate mode, time pots fast: rests at 0V, holds 5.1V (LEVEL CCW) / 10.4V (LEVEL CW) at both SHAPE ends | as designed (sim: 5.1 / 10.1V) | |
+| Gate mode, attack CW: after ~5s of gate 4.4V (linear) / 2.3V (exp) at LEVEL CCW, i.e. still ramping. Earlier "longest time ≈2s" was a pot-direction mix-up | slow end looks ~3× faster than sim (14.5s to 8V at LEVEL CW), not yet timed on the scope | measure, then decide (hard requirement is ~5s) |
+
+### Revisions
+Major revisions are new PCBs (new Gerbers, silkscreen revision). Minor revisions only change parts or values on
+the same PCB; existing boards are reworked and marked by hand. See "Releasing a board revision" in the top-level README.
+
+| Rev | Tag | Boards | Changes | Existing boards |
+|---|---|---|---|---|
+| 1 | `02-rev1` | main, control | first PCBs, ordered 2026-11-24 | |
+| 1.1 | `02-rev1.1` | main (control stays rev 1), same Gerbers as rev 1 | R10 150k → 180k (loop mode stalled with TL072H) | rework: replace R10, write "1.1" next to the silkscreen revision |
+
+Rev 2 notes (collect here, change nothing in KiCad until a new PCB is needed):
+- Slowest attack/release: decide after timing it on the scope (see bring-up table).
 
 ### Breadboard plan
 1. **Core with a fixed I_ABC:** a toggle stands in for S, a resistor from GND sets I_ABC (attack = release speed, slew-limiter behaviour).

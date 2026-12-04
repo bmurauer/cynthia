@@ -4,7 +4,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = open(os.path.join(HERE, 'env.cir')).read()
-DEFAULTS = dict(SAT=9.6, VP=11.5, VOS=0, XA=0.5, XR=0.5, SHAPE=0, MODE=0,
+DEFAULTS = dict(SAT=11.3, VP=11.5, VOS=0, XA=0.5, XR=0.5, SHAPE=0, MODE=0,
                 CVA=0, CVR=0, TG=1, TP=100)
 PROBES = ['v(ct)', 'v(out)', 'v(s)', 'v(q)', 'i(v.xota.vabc)', 'v(gin)', 'v(g)']
 NAMES = ['ct', 'out', 's', 'q', 'iabc', 'gate', 'g']
