@@ -10,6 +10,8 @@ potHoleDiameter = 7.5;
 switchHoleDiameter = 6;
 rotarySwitchHoleDiameter = 9.1;
 microSwitchHoleDiameter=3;
+linswitch_x=9;
+linswitch_y=19;
 
 
 function hp(x) = x * 5.08 - 0.3;
@@ -65,6 +67,16 @@ module rotarySwitch(x, y) {
 module sevenSegmentDisplay(x, y) {
     translate([x-6.5, y-9.6, -1]){
         cube([13, 19.2, thickness+2]);
+    }
+}
+
+module linswitch(x, y, rot=0) { 
+    translate([x, y, -1]) {
+        rotate(rot) {
+            translate([-linswitch_x/2, -linswitch_y/2, 0]) {
+            cube([linswitch_x, linswitch_y, thickness+2]);
+            }
+        }
     }
 }
 

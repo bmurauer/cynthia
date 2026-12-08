@@ -162,6 +162,15 @@ Lessons from the first batch of eurorack PCBs (#05 rev1), to keep in mind for ev
   - Boards of a split module keep their own revision (a #02 rev1.1 main board runs with a rev1 control board);
     the module tag carries the highest one.
 
+### Soldering
+
+- **Flux is not negligible.** Use as little as possible, keep it on the pads, and flush underneath every SOIC
+  with IPA before the first power-up (flood one side, wick it out on the other, repeat, let it dry). On #01 rev1,
+  a pool of still-liquid flux under the AS3340 leaked roughly 200nA from the timing capacitor node. The VCO
+  stalled at about 12Hz, drifted, and could not be tuned, because the low octaves were bent. A multimeter did
+  not reveal the leak. The scope did: the triangle was lopsided at low frequencies. High-impedance nodes (timing
+  capacitors, sample & hold, integrators) are the most sensitive.
+
 ### Bring-up
 
 - Measure every supply rail at the **far end** of a bus as well as at its source. On #05 rev1, a bad solder

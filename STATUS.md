@@ -7,9 +7,9 @@ Only the eurorack modules are tracked here, not the KOSMO ones.
 
 | Module | Stage | Breadboard | Next step | Notes | Updated |
 |--------|-------|------------|-----------|-------|---------|
-| #01 AS3340 VCO | 5 Ordered | Done | Bring-up when PCBs arrive | Tagged `01-rev1` | 2026-11-24 |
-| #02 Loop Env | 6 Bring-up | Done (gate and loop mode) | Measure rails at the far end of the bus; time the slowest attack/release on the scope (sim: 14.5s / 17.9s linear) | Tagged `02-rev1`. Main board reworked to rev 1.1 (R10 180k, loop mode fixed), works with #05. See README "Revisions" | 2026-12-04 |
-| #03 Quad VCA Mixer | 5 Ordered | Skipped: similar circuits proven in KOSMO modules, simple operation | Bring-up when PCBs arrive: trim CV Scale to unity, null CV Bleed | Tagged `03-rev1`. README I/O table is stale | 2026-11-24 |
+| #01 AS3340 VCO | 8 In use | Done | None | Tagged `01-rev1`, built as drawn. First AS3340 replaced because of flux under the chip, see README "Build Notes". As-built: works, no values recorded | 2026-12-08 |
+| #02 Loop Env | 8 In use | Done (gate and loop mode) | None | Tagged `02-rev1.1`: main board reworked to rev 1.1 (R10 180k), control board rev 1. Slowest times not timed, but slow enough in use | 2026-12-08 |
+| #03 Quad VCA Mixer | 8 In use | Skipped: similar circuits proven in KOSMO modules, simple operation | None | Tagged `03-rev1`, built as drawn. As-built: works, no values recorded | 2026-12-08 |
 | #04 Diode Ladder VCF | 2 Circuit | Not yet | Finish the schematic, then decide what to breadboard | PCB file only holds unrouted footprints | 2026-11-24 |
 | #05 MIDI to CV | 8 In use | Done | None | One conductor, one drum velocity player and two melodic players built and tested in the 84HP Eowave case. Rev2 notes in its README | 2026-11-24 |
 | #06 Output | 5 Ordered | Skipped: similar circuits proven in KOSMO modules, simple operation | Bring-up when PCBs arrive: test both JP3 positions | Tagged `06-rev1` | 2026-11-24 |

@@ -1,35 +1,63 @@
 # #02: Loop Envelope
 
-## Hard Requirements
-- attack, release  controls via potentiometer (sustain and decay are optional required)
-- swtich between gate/looping mode
-- switch between linear/exponential curve
-- slowest attack/release around 5 seconds 
-- fastest attack inaudibly fast (I'm not sure how fast that should be)
+An analog attack/release envelope that can also loop, with a continuous morph between linear and exponential curves.
+While the gate is high, the envelope rises and holds at its maximum. There are no separate decay and sustain controls.
 
-## Nice-to-have
-- CV for attack, release
-- sustain, decay
-- even slower attack/release
-- gate-to-trigger for plucking modes
+Status: in use, with a rev 1.1 main board and a rev 1 control board (tag `02-rev1.1`, see
+[Revisions](#revisions) and `STATUS.md`).
 
-## What I already have tried
-in my KOSMO build, I have several modules that tick all hard requirements except for the linear mode and the looping mode. I know how to implement the looping mode, but the linear mode has given me several headaches. The current state of the #02 module is a experiment, but linear stage is very finnicky and doesn't work correctly on the breadboard. In an earlier chat, we have determined that the architecture is suboptimal for this purpose. 
+## Requirements
 
-## Chips that I have available
-I have two Electric Druid ENVGEN8 chips, in DIP format. The datasheet is in the module directory. 
-I'm hesitating to use them, as they are THT only, and cost ~5€ per chip. 
+| Requirement | Result |
+|---|---|
+| Attack and release pots | Yes |
+| Switch between gate and loop mode | Yes |
+| Linear and exponential curve | Yes, as a continuous SHAPE pot instead of a switch |
+| Slowest attack/release around 5s | Yes |
+| Inaudibly fast attack | About 1ms (simulated) |
+| Nice to have: CV for attack and release | Yes |
+| Nice to have: decay, sustain | No |
+| Nice to have: gate-to-trigger for plucking | No. It would be a change to the gate input, not to the core |
 
-I have several LM13700 chips, both in THT and SMD variants. I don't fully understand how it can be used, but it should be suitable for the needs that I have.
+The envelope is analog on purpose, without an MCU. The LM13700 was chosen over the Electric Druid ENVGEN8, which is only
+available as THT and costs about 5€ per chip. An earlier experiment (RC timing with switched transistor current sources for
+the linear mode) never worked reliably on the breadboard and was dropped.
 
+## Controls
 
-## Other design requirements 
-I want to keep this part analog, and not rely on a MCU to perform fancy things. 
+All on the control board.
 
-## Design (rev 2): LM13700 slew core
+| Ref | Label | Function |
+|-----|-------|----------|
+| RV1 | ATTACK | Attack time, slower clockwise |
+| RV2 | RELEASE | Release time, slower clockwise |
+| RV3 | SHAPE | Exponential (CCW) to linear (CW) |
+| RV4 | LEVEL ("GAIN" in the schematic) | Output gain 1 to 2 |
+| SW1 | Manual Gate | Same as a high gate at GATE IN |
+| SW2 | GATE/LOOP | Follow the gate, or cycle freely |
+| SW3 | Normal/Inverted | Polarity of ENV OUT |
+| D4 / D3 | LEDs | Green: positive output, red: negative output |
 
-Status: designed, simulated (behavioural OTA model) and fully breadboarded (gate and loop mode); rev 1 PCBs built, in bring-up (tag `02-rev1`, see [Rev 1 bring-up](#rev-1-bring-up)). See `STATUS.md`.
-Replaces the rev 1 experiment (RC timing with switched transistor current sources for linear mode).
+## I/O Specification
+
+All jacks are on the control board. Thresholds are calculated from the netlist.
+
+### Inputs
+
+| Ref | Label | Signal Type (Design) | Expected Behavior / Range (Design) | Measured Behavior / Range (As-Built) | Notes |
+|-----|-------|-----------------------|--------------------------------------|-----------------------------------------|-------|
+| J1 | GATE IN | gate | High above about +2V, low below about +1V | Works with #05 | Through D1, so negative voltages are ignored, and the manual gate can't drive +12V into the patched source. No effect in loop mode. |
+| J2 | ATTACK CV | CV | +1V makes the attack about 2.8x faster, negative CV makes it slower | Works as designed (no values recorded) | Added to the ATTACK pot. Any CV up to +/-12V is safe, see [Time channels](#time-channels). |
+| J3 | RELEASE CV | CV | +1V makes the release about 2.8x faster, negative CV makes it slower | Works as designed (no values recorded) | Added to the RELEASE pot. |
+
+### Outputs
+
+| Ref | Label | Signal Type (Design) | Expected Behavior / Range (Design) | Measured Behavior / Range (As-Built) | Notes |
+|-----|-------|-----------------------|--------------------------------------|-----------------------------------------|-------|
+| J7 | ENV OUT | CV | Gate mode: rests at 0V, holds at 5.1V (LEVEL CCW) to 10.1V (LEVEL CW). Loop mode at LEVEL CW: about 0.45-1.2V to 7.2-8.6V. Negative when inverted | Gate mode: 0V, 5.1V (LEVEL CCW) to 10.4V (LEVEL CW). Loop mode works at both SHAPE ends | 1k in series |
+| J6 | EOC OUT | gate | 0V / about +10V. Gate mode: goes high at the end of the release, and stays high until the next gate. Loop mode: high during the attack, low during the release | Works as designed (no values recorded) | 1k in series. Hotter than the 0/+5V used by newer modules. |
+
+## Design: LM13700 slew core
 
 ### Principle
 An LM13700 outputs a current `I_out = I_ABC * tanh(V_diff / 52mV)` that charges the timing cap C_T.
@@ -105,7 +133,19 @@ ICs: main U1 LM13700 (one half used, second half spare, e.g. for a VCA later), m
   R10 is **180k** since rev 1.1 (rev 1: 150k, see [Revisions](#revisions)). With 150k and a TL072H (output ≈0.2V from the rails), the threshold sits at
   ≈ −130mV (measured) and loop mode stalls after one cycle; the breadboard used a non-H TL072 (≈1.6–2.2V headroom) and hid this.
 - D3 makes the gate forcing one-way: without it, a low gate would drag U2A(−) below the lower threshold and fire EOC at the start of the release.
-- Pluck (gate-to-trigger) would be a modification of the gate input, not of the core.
+
+### Test points
+
+| Ref | Board | Net | Expected |
+|-----|-------|-----|----------|
+| TP6 / TP8 | main | +12V / -12V | Rails after the protection diodes |
+| TP7 | main | GND | Wire loop for the scope's ground clip |
+| TP3 | main | BASE_ATTACK | +0.03..+0.29V over the pot while attacking, +0.55..+0.85V when switched off |
+| TP2 | main | BASE_RELEASE | +0.03..+0.29V over the pot while releasing, +0.55..+0.85V when switched off |
+| TP5 | main | S̄ (Q1 collector) | Near 0V during attack and hold, high during release and rest |
+| TP1 / TP2 | control | +12V / -12V | Rails at the far end of the board-to-board header |
+
+TP2 exists on both boards.
 
 ### Simulated performance
 Simulation files are in [`sim/`](sim/) (`python3 sim/verify.py`, needs ngspice + numpy + matplotlib).
@@ -141,7 +181,7 @@ Built 2026-12-04, PCB U2–U4 and control U1 are TL072H (the breadboard used non
 |---|---|---|
 | Loop mode stalls: one cycle, then output 0V. U2 pin 3 at −130mV | U2A lower threshold below 0V with the TL072H's near-rail swing (see Logic) | R10 150k → 180k (rev 1.1). Loop mode verified at both SHAPE ends and with #05 |
 | Gate mode, time pots fast: rests at 0V, holds 5.1V (LEVEL CCW) / 10.4V (LEVEL CW) at both SHAPE ends | as designed (sim: 5.1 / 10.1V) | |
-| Gate mode, attack CW: after ~5s of gate 4.4V (linear) / 2.3V (exp) at LEVEL CCW, i.e. still ramping. Earlier "longest time ≈2s" was a pot-direction mix-up | slow end looks ~3× faster than sim (14.5s to 8V at LEVEL CW), not yet timed on the scope | measure, then decide (hard requirement is ~5s) |
+| Gate mode, attack CW: after ~5s of gate 4.4V (linear) / 2.3V (exp) at LEVEL CCW, i.e. still ramping. Earlier "longest time ≈2s" was a pot-direction mix-up | slow end looks ~3× faster than sim (14.5s to 8V at LEVEL CW), never timed on the scope | none: slow enough in use (requirement is ~5s), closed 2026-12-08 |
 
 ### Revisions
 Major revisions are new PCBs (new Gerbers, silkscreen revision). Minor revisions only change parts or values on
@@ -153,9 +193,11 @@ the same PCB; existing boards are reworked and marked by hand. See "Releasing a 
 | 1.1 | `02-rev1.1` | main (control stays rev 1), same Gerbers as rev 1 | R10 150k → 180k (loop mode stalled with TL072H) | rework: replace R10, write "1.1" next to the silkscreen revision |
 
 Rev 2 notes (collect here, change nothing in KiCad until a new PCB is needed):
-- Slowest attack/release: decide after timing it on the scope (see bring-up table).
+- None so far.
 
 ### Breadboard plan
+Done before rev 1. Kept for reference, as the DC checks also help with fault finding.
+
 1. **Core with a fixed I_ABC:** a toggle stands in for S, a resistor from GND sets I_ABC (attack = release speed, slew-limiter behaviour).
    Check linear vs exponential ramps with the shape pot, the 0V rest level (clamp) and the slope (I = C·dV/dt, 100µA ≈ 1V/ms).
 
