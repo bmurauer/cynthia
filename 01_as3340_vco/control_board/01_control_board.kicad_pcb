@@ -50,7 +50,7 @@
 		)
 		(capping no)
 		(filling no)
-		(aux_axis_origin 105 45)
+		(aux_axis_origin 104 31.125)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -4789,6 +4789,17 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "468050f8-c373-426b-9c82-19756f77118c")
+	)
+	(gr_rect
+		(start 104 31.125)
+		(end 144 159.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "User.1")
+		(uuid "5a08c83d-9601-42a3-967a-6854345d2ddf")
 	)
 	(gr_text "#01: AS3340 VCO - Control Board\nRev 1\nBenjamin Murauer"
 		(at 142 110.5 0)
