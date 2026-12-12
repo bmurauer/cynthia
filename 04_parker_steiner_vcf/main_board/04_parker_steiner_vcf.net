@@ -1,19 +1,67 @@
 (export
 	(version "E")
 	(design
-		(source "/home/benjamin/git/cynthia/04_diode_ladder_vcf/04_diode_ladder_vcf.kicad_sch")
-		(date "2026-11-08T22:37:07")
+		(source "/home/benjamin/git/cynthia/04_parker_steiner_vcf/main_board/04_parker_steiner_vcf.kicad_sch")
+		(date "2026-12-12T20:44:00")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
 			(name "/")
 			(tstamps "/")
 			(title_block
-				(title "#04 Diode Ladder VCF")
+				(title "#04: Steiner-Parker VCF - Main Board")
 				(company "Benjamin Murauer")
 				(rev "1")
-				(date "2026-06-28")
-				(source "04_diode_ladder_vcf.kicad_sch")
+				(date "2026-12-12")
+				(source "04_parker_steiner_vcf.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/VCA/")
+			(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			(title_block
+				(title "#04: Steiner-Parker VCF - Main Board")
+				(company "Benjamin Murauer")
+				(rev "1")
+				(date "2026-12-12")
+				(source "vca.kicad_sch")
 				(comment
 					(number "1")
 					(value "")
@@ -57,11 +105,13 @@
 		(comp
 			(ref "C1")
 			(value "22uF")
-			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+			(footprint "cynthia:CP_Radial_D5.0mm_P2.00mm")
 			(description "Polarized capacitor, small US symbol")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+					(name "KiLib_Generator") "capacitor/THT/other")
+				(field
+					(name "Footprint") "cynthia:CP_Radial_D5.0mm_P2.00mm")
 				(field
 					(name "Datasheet")
 				)
@@ -74,12 +124,16 @@
 				(description "Polarized capacitor, small US symbol")
 			)
 			(property
+				(name "KiLib_Generator")
+				(value "capacitor/THT/other")
+			)
+			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -93,7 +147,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0b34f4a6-4b65-4926-bd02-2ba9c9755e50")
+			(tstamps "fe7ad396-d6be-4bf4-a1fb-c0319b0046c7")
 			(units
 				(unit
 					(name "A")
@@ -111,11 +165,13 @@
 		(comp
 			(ref "C2")
 			(value "22uF")
-			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+			(footprint "cynthia:CP_Radial_D5.0mm_P2.00mm")
 			(description "Polarized capacitor, small US symbol")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+					(name "KiLib_Generator") "capacitor/THT/other")
+				(field
+					(name "Footprint") "cynthia:CP_Radial_D5.0mm_P2.00mm")
 				(field
 					(name "Datasheet")
 				)
@@ -128,12 +184,16 @@
 				(description "Polarized capacitor, small US symbol")
 			)
 			(property
+				(name "KiLib_Generator")
+				(value "capacitor/THT/other")
+			)
+			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -147,7 +207,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "703d9ab8-1c03-41e1-a6b3-76d3a61a5d43")
+			(tstamps "91ffda85-863e-44e9-a936-70a5813bc815")
 			(units
 				(unit
 					(name "A")
@@ -177,17 +237,17 @@
 					(name "Description") "Unpolarized capacitor, small symbol")
 			)
 			(libsource
-				(lib "")
-				(part "C_Small_1")
+				(lib "Device")
+				(part "C_Small")
 				(description "Unpolarized capacitor, small symbol")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -201,7 +261,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ef8614f2-7dab-48b9-8f33-ff7c3652a866")
+			(tstamps "5e8279cc-2ca4-4153-b829-e837cee217a0")
 			(units
 				(unit
 					(name "A")
@@ -237,11 +297,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -255,7 +315,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "1ef2ae5a-1bff-43e0-b378-e021c482f37b")
+			(tstamps "c145dc5c-ea8e-4efc-962b-b45bddde420a")
 			(units
 				(unit
 					(name "A")
@@ -271,8 +331,8 @@
 			)
 		)
 		(comp
-			(ref "C6")
-			(value "1.5n")
+			(ref "C5")
+			(value "1.5n C0G")
 			(footprint "cynthia:C SMD 0805")
 			(description "Unpolarized capacitor")
 			(fields
@@ -291,11 +351,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -325,8 +385,116 @@
 			)
 		)
 		(comp
+			(ref "C6")
+			(value "2.2μF")
+			(footprint "cynthia:CP_Radial_D5.0mm_P2.00mm")
+			(description "Polarized capacitor, small US symbol")
+			(fields
+				(field
+					(name "Footprint") "cynthia:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor, small US symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized_Small_US")
+				(description "Polarized capacitor, small US symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_parker_steiner_vcf")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_parker_steiner_vcf.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b4393ace-8c8a-4588-bab0-34527d3bd01c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "2.2μF")
+			(footprint "cynthia:CP_Radial_D5.0mm_P2.00mm")
+			(description "Polarized capacitor, small US symbol")
+			(fields
+				(field
+					(name "Footprint") "cynthia:CP_Radial_D5.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor, small US symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized_Small_US")
+				(description "Polarized capacitor, small US symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_parker_steiner_vcf")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_parker_steiner_vcf.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5636ae8a-2a87-49a6-b013-f305d79a6006")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
 			(ref "C8")
-			(value "1.5n")
+			(value "1.5n C0G")
 			(footprint "cynthia:C SMD 0805")
 			(description "Unpolarized capacitor")
 			(fields
@@ -345,11 +513,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -381,11 +549,11 @@
 		(comp
 			(ref "C9")
 			(value "680n")
-			(footprint "Capacitor_THT:C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4")
+			(footprint "cynthia:C SMD 0805")
 			(description "Unpolarized capacitor")
 			(fields
 				(field
-					(name "Footprint") "Capacitor_THT:C_Rect_L10.0mm_W4.0mm_P7.50mm_MKS4")
+					(name "Footprint") "cynthia:C SMD 0805")
 				(field
 					(name "Datasheet")
 				)
@@ -399,11 +567,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -434,17 +602,17 @@
 		)
 		(comp
 			(ref "C10")
-			(value "47μF")
-			(footprint "cynthia:CP_Radial_D6.3mm_P2.50mm")
+			(value "22μF")
+			(footprint "cynthia:CP_Radial_D5.0mm_P2.00mm")
+			(description "Polarized capacitor, small US symbol")
 			(fields
 				(field
-					(name "Footprint") "cynthia:CP_Radial_D6.3mm_P2.50mm")
+					(name "Footprint") "cynthia:CP_Radial_D5.0mm_P2.00mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Polarized capacitor, small US symbol")
 			)
 			(libsource
 				(lib "Device")
@@ -453,11 +621,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -488,7 +656,7 @@
 		)
 		(comp
 			(ref "C11")
-			(value "1.5n")
+			(value "1.5n C0G")
 			(footprint "cynthia:C SMD 0805")
 			(description "Unpolarized capacitor")
 			(fields
@@ -507,11 +675,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -542,17 +710,17 @@
 		)
 		(comp
 			(ref "C12")
-			(value "10uF")
-			(footprint "cynthia:CP_Radial_D6.3mm_P2.50mm")
+			(value "22μF")
+			(footprint "cynthia:CP_Radial_D5.0mm_P2.00mm")
+			(description "Polarized capacitor, small US symbol")
 			(fields
 				(field
-					(name "Footprint") "cynthia:CP_Radial_D6.3mm_P2.50mm")
+					(name "Footprint") "cynthia:CP_Radial_D5.0mm_P2.00mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Polarized capacitor, small US symbol")
 			)
 			(libsource
 				(lib "Device")
@@ -561,173 +729,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "CP_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "93150d46-2830-4cef-9b02-16a54afc28f3")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C13")
-			(value "47μF")
-			(footprint "cynthia:CP_Radial_D6.3mm_P2.50mm")
-			(fields
-				(field
-					(name "Footprint") "cynthia:CP_Radial_D6.3mm_P2.50mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C_Polarized_Small_US")
-				(description "Polarized capacitor, small US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "CP_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "2b0994f5-edf7-4694-a825-a246b415278f")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C14")
-			(value "10μF")
-			(footprint "cynthia:CP_Radial_D6.3mm_P2.50mm")
-			(fields
-				(field
-					(name "Footprint") "cynthia:CP_Radial_D6.3mm_P2.50mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C_Polarized_Small_US")
-				(description "Polarized capacitor, small US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "CP_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "4c182984-de14-42b3-bad1-b4f033791c70")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C15")
-			(value "47μF")
-			(footprint "cynthia:CP_Radial_D6.3mm_P2.50mm")
-			(fields
-				(field
-					(name "Footprint") "cynthia:CP_Radial_D6.3mm_P2.50mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C_Polarized_Small_US")
-				(description "Polarized capacitor, small US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -757,18 +763,18 @@
 			)
 		)
 		(comp
-			(ref "C16")
-			(value "2.2μF")
-			(footprint "cynthia:CP_Radial_D6.3mm_P2.50mm")
+			(ref "C13")
+			(value "22μF")
+			(footprint "cynthia:CP_Radial_D5.0mm_P2.00mm")
+			(description "Polarized capacitor, small US symbol")
 			(fields
 				(field
-					(name "Footprint") "cynthia:CP_Radial_D6.3mm_P2.50mm")
+					(name "Footprint") "cynthia:CP_Radial_D5.0mm_P2.00mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Polarized capacitor, small US symbol")
 			)
 			(libsource
 				(lib "Device")
@@ -777,11 +783,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -795,61 +801,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "5636ae8a-2a87-49a6-b013-f305d79a6006")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C17")
-			(value "2.2μF")
-			(footprint "cynthia:CP_Radial_D6.3mm_P2.50mm")
-			(fields
-				(field
-					(name "Footprint") "cynthia:CP_Radial_D6.3mm_P2.50mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "C_Polarized_Small_US")
-				(description "Polarized capacitor, small US symbol")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "CP_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "b97a3389-3386-4137-b68d-2a4eff3aef34")
+			(tstamps "2b0994f5-edf7-4694-a825-a246b415278f")
 			(units
 				(unit
 					(name "A")
@@ -866,56 +818,44 @@
 		)
 		(comp
 			(ref "D1")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N5819HW-7-F")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0011437026/DIOD-S-A0011683586-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6")
+			(description "40V 600mV@1A 1A SOD-123 Schottky Barrier Diodes, SOD-123")
 			(fields
 				(field
-					(name "Sim.Device") "D")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Sim.Pins") "1=K 2=A")
+					(name "Datasheet") "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0011437026/DIOD-S-A0011683586-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Diode")
+					(name "Description") "40V 600mV@1A 1A SOD-123 Schottky Barrier Diodes, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
-			)
-			(property
-				(name "Sim.Device")
-				(value "D")
-			)
-			(property
-				(name "Sim.Pins")
-				(value "1=K 2=A")
+				(lib "Diode")
+				(part "1N5819WS")
+				(description "40V 600mV@1A 1A SOD-323 Schottky Barrier Diodes, SOD-323")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
-				(value "diode")
+				(value "diode Schottky")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?323*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "c9b02ca3-060d-48b0-bb4f-ee382058aefd")
+			(tstamps "65d17fcb-5325-4ea6-a51e-9b38a38e0aa5")
 			(units
 				(unit
 					(name "A")
@@ -932,56 +872,44 @@
 		)
 		(comp
 			(ref "D2")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N5819HW-7-F")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0011437026/DIOD-S-A0011683586-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6")
+			(description "40V 600mV@1A 1A SOD-123 Schottky Barrier Diodes, SOD-123")
 			(fields
 				(field
-					(name "Sim.Device") "D")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Sim.Pins") "1=K 2=A")
+					(name "Datasheet") "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0011437026/DIOD-S-A0011683586-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Diode")
+					(name "Description") "40V 600mV@1A 1A SOD-123 Schottky Barrier Diodes, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
-			)
-			(property
-				(name "Sim.Device")
-				(value "D")
-			)
-			(property
-				(name "Sim.Pins")
-				(value "1=K 2=A")
+				(lib "Diode")
+				(part "1N5819WS")
+				(description "40V 600mV@1A 1A SOD-323 Schottky Barrier Diodes, SOD-323")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
-				(value "diode")
+				(value "diode Schottky")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?323*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f383cfbf-bb16-4199-b05a-3e2ca5512bc6")
+			(tstamps "400aa32a-c1ef-4606-aa85-2670797a7639")
 			(units
 				(unit
 					(name "A")
@@ -1029,11 +957,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1047,7 +975,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "720a77c0-30ff-44f2-b995-4dbc5f69c2fd")
+			(tstamps "c9b02ca3-060d-48b0-bb4f-ee382058aefd")
 			(units
 				(unit
 					(name "A")
@@ -1095,11 +1023,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1113,7 +1041,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "ba8b5cd7-be96-4833-a863-028146bf46b7")
+			(tstamps "f383cfbf-bb16-4199-b05a-3e2ca5512bc6")
 			(units
 				(unit
 					(name "A")
@@ -1161,11 +1089,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1179,7 +1107,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "561b2614-f057-46a3-b5f0-9abfe76dc15c")
+			(tstamps "720a77c0-30ff-44f2-b995-4dbc5f69c2fd")
 			(units
 				(unit
 					(name "A")
@@ -1227,11 +1155,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1245,7 +1173,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "c6076289-e8af-49ea-86d4-9d883c1303d4")
+			(tstamps "ba8b5cd7-be96-4833-a863-028146bf46b7")
 			(units
 				(unit
 					(name "A")
@@ -1293,11 +1221,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1311,7 +1239,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "6a0cb5f2-2ab2-4ed7-a583-3c7914cec2a6")
+			(tstamps "561b2614-f057-46a3-b5f0-9abfe76dc15c")
 			(units
 				(unit
 					(name "A")
@@ -1359,11 +1287,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1377,7 +1305,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e74b40b9-c391-4295-8b44-d9becf7284f8")
+			(tstamps "c6076289-e8af-49ea-86d4-9d883c1303d4")
 			(units
 				(unit
 					(name "A")
@@ -1425,11 +1353,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1443,7 +1371,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d9e8d4e3-f44e-41b1-972a-9800d264156d")
+			(tstamps "6a0cb5f2-2ab2-4ed7-a583-3c7914cec2a6")
 			(units
 				(unit
 					(name "A")
@@ -1491,11 +1419,143 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e74b40b9-c391-4295-8b44-d9becf7284f8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D11")
+			(value "1N4148WS")
+			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
+			(description "Diode")
+			(fields
+				(field
+					(name "Sim.Device") "D")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D")
+				(description "Diode")
+			)
+			(property
+				(name "Sim.Device")
+				(value "D")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_parker_steiner_vcf")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_parker_steiner_vcf.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d9e8d4e3-f44e-41b1-972a-9800d264156d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D12")
+			(value "1N4148WS")
+			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
+			(description "Diode")
+			(fields
+				(field
+					(name "Sim.Device") "D")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D")
+				(description "Diode")
+			)
+			(property
+				(name "Sim.Device")
+				(value "D")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_parker_steiner_vcf")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1525,119 +1585,13 @@
 			)
 		)
 		(comp
-			(ref "D11")
-			(value "SS14")
-			(footprint "Diode_SMD:D_SMA")
-			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "40V 1A Schottky Diode, SMA")
-			(fields
-				(field
-					(name "Footprint") "Diode_SMD:D_SMA")
-				(field
-					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
-				(field
-					(name "Description") "40V 1A Schottky Diode, SMA")
-			)
-			(libsource
-				(lib "Diode")
-				(part "SS14")
-				(description "40V 1A Schottky Diode, SMA")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "diode Schottky")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "D*SMA*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "6ced661a-a388-4d8b-ba3b-95766197e14d")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "D12")
-			(value "SS14")
-			(footprint "Diode_SMD:D_SMA")
-			(datasheet "https://www.vishay.com/docs/88746/ss12.pdf")
-			(description "40V 1A Schottky Diode, SMA")
-			(fields
-				(field
-					(name "Footprint") "Diode_SMD:D_SMA")
-				(field
-					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
-				(field
-					(name "Description") "40V 1A Schottky Diode, SMA")
-			)
-			(libsource
-				(lib "Diode")
-				(part "SS14")
-				(description "40V 1A Schottky Diode, SMA")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "diode Schottky")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "D*SMA*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "ee7051f4-e18f-4c75-a471-ed818b9842e0")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "H1")
 			(value "Eurorack 10 pin header")
 			(footprint "cynthia:Eurorack Header")
 			(description "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(fields
+				(field
+					(name "KiLib_Generator") "connector/pin_header_socket")
 				(field
 					(name "Footprint") "cynthia:Eurorack Header")
 				(field
@@ -1652,12 +1606,16 @@
 				(description "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
 			)
 			(property
+				(name "KiLib_Generator")
+				(value "connector/pin_header_socket")
+			)
+			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -1712,56 +1670,62 @@
 		)
 		(comp
 			(ref "J1")
-			(value "Audio In")
-			(footprint "cynthia:3.5mm jack mono switched")
-			(description "Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)")
+			(value "A")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
+			(description "Generic connector, single row, 01x05, script generated")
 			(fields
 				(field
-					(name "Footprint") "cynthia:3.5mm jack mono switched")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)")
+					(name "Description") "Generic connector, single row, 01x05, script generated")
 			)
 			(libsource
-				(lib "Connector_Audio")
-				(part "AudioJack2_SwitchT")
-				(description "Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)")
+				(lib "Connector")
+				(part "Conn_01x05_Pin")
+				(description "Generic connector, single row, 01x05, script generated")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
-				(value "audio jack receptacle mono headphones phone TS connector")
+				(value "connector")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "Jack*")
+				(value "Connector*:*_1x??_*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "e0ce5d49-0bd2-4062-a2fc-80d5e1f69dea")
+			(tstamps "8cbdf236-a696-4a0b-9276-55c30509798b")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "S")
+							(num "1")
 						)
 						(pin
-							(num "T")
+							(num "2")
 						)
 						(pin
-							(num "TN")
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
 						)
 					)
 				)
@@ -1769,56 +1733,62 @@
 		)
 		(comp
 			(ref "J2")
-			(value "Cutoff CV In")
-			(footprint "cynthia:3.5mm jack mono switched")
-			(description "Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)")
+			(value "B")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
+			(description "Generic connector, single row, 01x05, script generated")
 			(fields
 				(field
-					(name "Footprint") "cynthia:3.5mm jack mono switched")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)")
+					(name "Description") "Generic connector, single row, 01x05, script generated")
 			)
 			(libsource
-				(lib "Connector_Audio")
-				(part "AudioJack2_SwitchT")
-				(description "Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)")
+				(lib "Connector")
+				(part "Conn_01x05_Pin")
+				(description "Generic connector, single row, 01x05, script generated")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
-				(value "audio jack receptacle mono headphones phone TS connector")
+				(value "connector")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "Jack*")
+				(value "Connector*:*_1x??_*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "dfbe33f2-13e2-4d34-bcf9-6d9220f72768")
+			(tstamps "073dbf2a-422e-4942-932d-64c61024fe32")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "S")
+							(num "1")
 						)
 						(pin
-							(num "T")
+							(num "2")
 						)
 						(pin
-							(num "TN")
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
 						)
 					)
 				)
@@ -1826,53 +1796,59 @@
 		)
 		(comp
 			(ref "J3")
-			(value "Audio Out")
-			(footprint "cynthia:3.5mm jack mono switched")
+			(value "C")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
+			(description "Generic connector, single row, 01x04, script generated")
 			(fields
 				(field
-					(name "Footprint") "cynthia:3.5mm jack mono switched")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Generic connector, single row, 01x04, script generated")
 			)
 			(libsource
 				(lib "Connector")
-				(part "AudioJack2")
-				(description "Audio Jack, 2 Poles (Mono / TS)")
+				(part "Conn_01x04_Pin")
+				(description "Generic connector, single row, 01x04, script generated")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
-				(value "audio jack receptacle mono phone headphone TS connector")
+				(value "connector")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "Jack*")
+				(value "Connector*:*_1x??_*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "bd24ba1f-0acb-41c3-b7cf-da556d3b8221")
+			(tstamps "078027d6-e3e3-4f5a-af73-6a7550d85f92")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "S")
+							(num "1")
 						)
 						(pin
-							(num "T")
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
 						)
 					)
 				)
@@ -1880,137 +1856,70 @@
 		)
 		(comp
 			(ref "Q1")
-			(value "BC847")
-			(footprint "Package_TO_SOT_SMD:SOT-23")
-			(datasheet "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657")
-			(description "0.1A Ic, 45V Vce, NPN Transistor, SOT-23")
+			(value "BCM847BS")
+			(footprint "Package_TO_SOT_SMD:SOT-363_SC-70-6")
+			(datasheet "https://assets.nexperia.com/documents/data-sheet/BCM847BS.pdf")
+			(description "100mA IC, 45V Vce, Matched Dual NPN/NPN Transistors, SOT-363")
 			(fields
 				(field
-					(name "Sim.Device") "NPN")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-363_SC-70-6")
 				(field
-					(name "Sim.Pins") "1=B 2=E 3=C")
+					(name "Datasheet") "https://assets.nexperia.com/documents/data-sheet/BCM847BS.pdf")
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
-				(field
-					(name "Datasheet") "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657")
-				(field
-					(name "Description") "0.1A Ic, 45V Vce, NPN Transistor, SOT-23")
+					(name "Description") "100mA IC, 45V Vce, Matched Dual NPN/NPN Transistors, SOT-363")
 			)
 			(libsource
-				(lib "Transistor_BJT")
-				(part "BC847")
-				(description "0.1A Ic, 45V Vce, NPN Transistor, SOT-23")
-			)
-			(property
-				(name "Sim.Device")
-				(value "NPN")
-			)
-			(property
-				(name "Sim.Pins")
-				(value "1=B 2=E 3=C")
+				(lib "cynthia")
+				(part "BCM847BS")
+				(description "100mA IC, 45V Vce, Matched Dual NPN/NPN Transistors, SOT-363")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
-				(value "NPN Small Signal Transistor")
+				(value "NPN/NPN Transistor")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "SOT?23*")
+				(value "SOT?363*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "7d2982f1-c881-46bf-8645-70a22e000bfd")
+			(tstamps "642b4b97-547c-440b-a3cc-bacc0b62fbe2" "33d47b89-776c-4bd7-adbc-c822b3ba98f8")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "1")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
 							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "1")
 						)
 					)
 				)
-			)
-		)
-		(comp
-			(ref "Q2")
-			(value "BC847")
-			(footprint "Package_TO_SOT_SMD:SOT-23")
-			(datasheet "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657")
-			(description "0.1A Ic, 45V Vce, NPN Transistor, SOT-23")
-			(fields
-				(field
-					(name "Sim.Device") "NPN")
-				(field
-					(name "Sim.Pins") "1=B 2=E 3=C")
-				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
-				(field
-					(name "Datasheet") "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657")
-				(field
-					(name "Description") "0.1A Ic, 45V Vce, NPN Transistor, SOT-23")
-			)
-			(libsource
-				(lib "Transistor_BJT")
-				(part "BC847")
-				(description "0.1A Ic, 45V Vce, NPN Transistor, SOT-23")
-			)
-			(property
-				(name "Sim.Device")
-				(value "NPN")
-			)
-			(property
-				(name "Sim.Pins")
-				(value "1=B 2=E 3=C")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "NPN Small Signal Transistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "SOT?23*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "40f4ebff-1ce2-46f8-881c-ca377cbe4dfd")
-			(units
 				(unit
-					(name "A")
+					(name "B")
 					(pins
 						(pin
-							(num "1")
+							(num "5")
 						)
 						(pin
 							(num "3")
 						)
 						(pin
-							(num "2")
+							(num "4")
 						)
 					)
 				)
@@ -2018,170 +1927,9 @@
 		)
 		(comp
 			(ref "R1")
-			(value "47k")
-			(footprint "cynthia:R SMD  0805")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "8bf90aa0-0e86-4bca-b097-b471ed3ae297")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R2")
-			(value "10k")
-			(footprint "cynthia:R SMD  0805")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "640b7c21-c793-43fa-8f60-23d16640bda8")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R3")
-			(value "10k")
-			(footprint "cynthia:R SMD  0805")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "d8f84b94-faa1-4137-99b8-78793420c836")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R4")
 			(value "220k")
 			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
 			(fields
 				(field
 					(name "Footprint") "cynthia:R SMD  0805")
@@ -2189,8 +1937,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Resistor")
 			)
 			(libsource
 				(lib "Device")
@@ -2199,11 +1946,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2233,9 +1980,10 @@
 			)
 		)
 		(comp
-			(ref "R5")
+			(ref "R2")
 			(value "100k")
 			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
 			(fields
 				(field
 					(name "Footprint") "cynthia:R SMD  0805")
@@ -2243,8 +1991,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Resistor")
 			)
 			(libsource
 				(lib "Device")
@@ -2253,11 +2000,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2287,171 +2034,10 @@
 			)
 		)
 		(comp
-			(ref "R6")
-			(value "10k")
-			(footprint "cynthia:R SMD  0805")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "782b5131-3161-40f8-91c9-4a40d7a999d4")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R7")
-			(value "180k")
-			(footprint "cynthia:R SMD  0805")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "8a7a385b-d544-432e-87b8-881711782c89")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R8")
-			(value "1.8k")
-			(footprint "cynthia:R SMD  0805")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "c8c03d17-e897-4023-8158-191ce207711e")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R9")
+			(ref "R3")
 			(value "220R")
 			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
 			(fields
 				(field
 					(name "Footprint") "cynthia:R SMD  0805")
@@ -2459,8 +2045,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Resistor")
 			)
 			(libsource
 				(lib "Device")
@@ -2469,11 +2054,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2503,7 +2088,169 @@
 			)
 		)
 		(comp
-			(ref "R10")
+			(ref "R4")
+			(value "1.8k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_parker_steiner_vcf")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_parker_steiner_vcf.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c8c03d17-e897-4023-8158-191ce207711e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "180k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_parker_steiner_vcf")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_parker_steiner_vcf.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8a7a385b-d544-432e-87b8-881711782c89")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "180k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "04_parker_steiner_vcf")
+			)
+			(property
+				(name "Sheetfile")
+				(value "04_parker_steiner_vcf.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b06f816b-0ed0-4b45-950b-5deb5a669f3e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
 			(value "390R")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
@@ -2523,11 +2270,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2557,7 +2304,7 @@
 			)
 		)
 		(comp
-			(ref "R11")
+			(ref "R8")
 			(value "1k")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
@@ -2577,11 +2324,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2611,7 +2358,7 @@
 			)
 		)
 		(comp
-			(ref "R12")
+			(ref "R9")
 			(value "1k")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
@@ -2631,11 +2378,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2665,9 +2412,10 @@
 			)
 		)
 		(comp
-			(ref "R13")
+			(ref "R10")
 			(value "3k9")
 			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
 			(fields
 				(field
 					(name "Footprint") "cynthia:R SMD  0805")
@@ -2675,8 +2423,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Resistor")
 			)
 			(libsource
 				(lib "Device")
@@ -2685,11 +2432,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2719,9 +2466,10 @@
 			)
 		)
 		(comp
-			(ref "R14")
+			(ref "R11")
 			(value "82R")
 			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
 			(fields
 				(field
 					(name "Footprint") "cynthia:R SMD  0805")
@@ -2729,8 +2477,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Resistor")
 			)
 			(libsource
 				(lib "Device")
@@ -2739,11 +2486,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2773,61 +2520,7 @@
 			)
 		)
 		(comp
-			(ref "R15")
-			(value "180k")
-			(footprint "cynthia:R SMD  0805")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "ba6511c6-310f-4c27-9af0-5ac3df668951")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R16")
+			(ref "R12")
 			(value "1.8k")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
@@ -2847,11 +2540,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2881,9 +2574,10 @@
 			)
 		)
 		(comp
-			(ref "R17")
+			(ref "R13")
 			(value "2.2M")
 			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
 			(fields
 				(field
 					(name "Footprint") "cynthia:R SMD  0805")
@@ -2891,8 +2585,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Resistor")
 			)
 			(libsource
 				(lib "Device")
@@ -2901,11 +2594,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2935,9 +2628,10 @@
 			)
 		)
 		(comp
-			(ref "R18")
+			(ref "R14")
 			(value "1k")
 			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
 			(fields
 				(field
 					(name "Footprint") "cynthia:R SMD  0805")
@@ -2945,8 +2639,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Resistor")
 			)
 			(libsource
 				(lib "Device")
@@ -2955,11 +2648,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -2989,9 +2682,10 @@
 			)
 		)
 		(comp
-			(ref "R19")
+			(ref "R15")
 			(value "22k")
 			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
 			(fields
 				(field
 					(name "Footprint") "cynthia:R SMD  0805")
@@ -2999,8 +2693,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Resistor")
 			)
 			(libsource
 				(lib "Device")
@@ -3009,11 +2702,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3043,9 +2736,10 @@
 			)
 		)
 		(comp
-			(ref "R20")
+			(ref "R16")
 			(value "47k")
 			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
 			(fields
 				(field
 					(name "Footprint") "cynthia:R SMD  0805")
@@ -3053,8 +2747,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Resistor")
 			)
 			(libsource
 				(lib "Device")
@@ -3063,11 +2756,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3097,169 +2790,7 @@
 			)
 		)
 		(comp
-			(ref "R21")
-			(value "1M")
-			(footprint "cynthia:R SMD  0805")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "7603a2c8-f7fd-417d-a5f6-49f8dc754330")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R22")
-			(value "3k9")
-			(footprint "cynthia:R SMD  0805")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "6c9ec355-3af1-4dcb-96f4-7ccae728c8f9")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R23")
-			(value "220k")
-			(footprint "cynthia:R SMD  0805")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "fb8bdb4e-b369-42dc-a8e2-54d9acec77d8")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R24")
+			(ref "R17")
 			(value "10k")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
@@ -3279,11 +2810,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3313,9 +2844,10 @@
 			)
 		)
 		(comp
-			(ref "R25")
+			(ref "R18")
 			(value "220k")
 			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
 			(fields
 				(field
 					(name "Footprint") "cynthia:R SMD  0805")
@@ -3323,8 +2855,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "Resistor")
 			)
 			(libsource
 				(lib "Device")
@@ -3333,11 +2864,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3367,276 +2898,24 @@
 			)
 		)
 		(comp
-			(ref "R26")
-			(value "1k")
-			(footprint "cynthia:R SMD  0805")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "a98ba5ff-af84-495f-b994-be29d4668652")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R27")
-			(value "47k")
-			(footprint "cynthia:R SMD  0805")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description")
-				)
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "e0d60eff-8594-4ecd-aad6-9829d334384c")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "RV1")
-			(value "250k")
-			(footprint "cynthia:potientiometer")
-			(description "CV lvl")
-			(fields
-				(field
-					(name "Sim.Device") "R")
-				(field
-					(name "Sim.Type") "POT")
-				(field
-					(name "Sim.Pins") "1=r0 2=wiper 3=r1")
-				(field
-					(name "Footprint") "cynthia:potientiometer")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "CV lvl")
-			)
-			(libsource
-				(lib "Device")
-				(part "R_Potentiometer")
-				(description "Potentiometer")
-			)
-			(property
-				(name "Sim.Device")
-				(value "R")
-			)
-			(property
-				(name "Sim.Type")
-				(value "POT")
-			)
-			(property
-				(name "Sim.Pins")
-				(value "1=r0 2=wiper 3=r1")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "resistor variable")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Potentiometer*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "ded7a282-ab56-4525-8927-6ccca3aebb8a")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "RV2")
-			(value "100k")
-			(footprint "cynthia:potientiometer")
-			(description "Cutoff Offset")
-			(fields
-				(field
-					(name "Sim.Device") "R")
-				(field
-					(name "Sim.Type") "POT")
-				(field
-					(name "Sim.Pins") "1=r0 2=wiper 3=r1")
-				(field
-					(name "Footprint") "cynthia:potientiometer")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Cutoff Offset")
-			)
-			(libsource
-				(lib "Device")
-				(part "R_Potentiometer")
-				(description "Potentiometer")
-			)
-			(property
-				(name "Sim.Device")
-				(value "R")
-			)
-			(property
-				(name "Sim.Type")
-				(value "POT")
-			)
-			(property
-				(name "Sim.Pins")
-				(value "1=r0 2=wiper 3=r1")
-			)
-			(property
-				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
-			)
-			(property
-				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "resistor variable")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Potentiometer*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "eece4c16-a6fc-4f11-b50c-6313c4884e52")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "RV3")
 			(value "2k")
 			(footprint "cynthia:trimmer")
-			(description "Cutoff")
+			(description "cutoff cap")
 			(fields
+				(field
+					(name "Sim.Device") "R")
+				(field
+					(name "Sim.Type") "POT")
+				(field
+					(name "Sim.Pins") "1=r0 2=wiper 3=r1")
 				(field
 					(name "Footprint") "cynthia:trimmer")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Cutoff")
+					(name "Description") "cutoff cap")
 			)
 			(libsource
 				(lib "Device")
@@ -3644,12 +2923,24 @@
 				(description "Trim-potentiometer")
 			)
 			(property
+				(name "Sim.Device")
+				(value "R")
+			)
+			(property
+				(name "Sim.Type")
+				(value "POT")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=r0 2=wiper 3=r1")
+			)
+			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3682,10 +2973,10 @@
 			)
 		)
 		(comp
-			(ref "RV4")
+			(ref "RV2")
 			(value "1k")
 			(footprint "cynthia:trimmer")
-			(description "Symmetry")
+			(description "symmetry")
 			(fields
 				(field
 					(name "Sim.Device") "R")
@@ -3699,7 +2990,7 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Symmetry")
+					(name "Description") "symmetry")
 			)
 			(libsource
 				(lib "Device")
@@ -3720,11 +3011,11 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3757,202 +3048,153 @@
 			)
 		)
 		(comp
-			(ref "RV5")
-			(value "2k")
-			(footprint "cynthia:trimmer")
-			(description "Resonance")
+			(ref "TP1")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
+			(description "test point")
 			(fields
 				(field
-					(name "Footprint") "cynthia:trimmer")
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Resonance")
+					(name "Description") "test point")
 			)
 			(libsource
-				(lib "Device")
-				(part "R_Potentiometer_Trim")
-				(description "Trim-potentiometer")
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
-				(value "resistor variable trimpot trimmer")
+				(value "test point tp")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "Potentiometer*")
+				(value "Pin* Test*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "89a74741-46b6-45d6-84ea-a1701d8d152f")
+			(tstamps "83f4b4f2-8503-4472-b237-0c008a9e337f")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
 							(num "1")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "2")
 						)
 					)
 				)
 			)
 		)
 		(comp
-			(ref "RV6")
-			(value "100k")
-			(footprint "cynthia:potientiometer")
-			(description "Resonance")
+			(ref "TP2")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_THTPad_2.0x2.0mm_Drill1.0mm")
+			(description "test point")
 			(fields
 				(field
-					(name "Sim.Device") "R")
-				(field
-					(name "Sim.Type") "POT")
-				(field
-					(name "Sim.Pins") "1=r0 2=wiper 3=r1")
-				(field
-					(name "Footprint") "cynthia:potientiometer")
+					(name "Footprint") "TestPoint:TestPoint_THTPad_2.0x2.0mm_Drill1.0mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Resonance")
+					(name "Description") "test point")
 			)
 			(libsource
-				(lib "Device")
-				(part "R_Potentiometer")
-				(description "Potentiometer")
-			)
-			(property
-				(name "Sim.Device")
-				(value "R")
-			)
-			(property
-				(name "Sim.Type")
-				(value "POT")
-			)
-			(property
-				(name "Sim.Pins")
-				(value "1=r0 2=wiper 3=r1")
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
-				(value "resistor variable")
+				(value "test point tp")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "Potentiometer*")
+				(value "Pin* Test*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "c63f9a97-696b-4a35-a761-a17c540d4788")
+			(tstamps "f91fe442-1276-4db0-8d94-b573917cf59c")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
 							(num "1")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "2")
 						)
 					)
 				)
 			)
 		)
 		(comp
-			(ref "SW1")
-			(value "~")
-			(footprint "cynthia:switch_linear_2x4")
+			(ref "TP3")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
+			(description "test point")
 			(fields
 				(field
-					(name "Footprint") "cynthia:switch_linear_2x4")
+					(name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
 				(field
 					(name "Datasheet")
 				)
 				(field
-					(name "Description")
-				)
+					(name "Description") "test point")
 			)
 			(libsource
-				(lib "cynthia")
-				(part "switch_linear_2x4")
-				(description "")
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "4219540e-4e4c-47b9-a52a-ceac2bcf3b55")
+			(tstamps "c4685c25-c1dc-4178-85ec-7bc85a5352b1")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
 							(num "1")
-						)
-						(pin
-							(num "6")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
-							(num "3")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "5")
-						)
-						(pin
-							(num "7")
-						)
-						(pin
-							(num "8")
-						)
-						(pin
-							(num "9")
-						)
-						(pin
-							(num "10")
 						)
 					)
 				)
@@ -3960,30 +3202,30 @@
 		)
 		(comp
 			(ref "U1")
-			(value "TL074")
+			(value "TL074H")
 			(footprint "cynthia:SOIC-14_3.9x8.7mm_P1.27mm")
-			(datasheet "http://www.ti.com/lit/ds/symlink/tl071.pdf")
+			(datasheet "http://www.ti.com/lit/ds/symlink/tl071h.pdf")
 			(description "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14")
 			(fields
 				(field
 					(name "Footprint") "cynthia:SOIC-14_3.9x8.7mm_P1.27mm")
 				(field
-					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/tl071.pdf")
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/tl071h.pdf")
 				(field
 					(name "Description") "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14")
 			)
 			(libsource
-				(lib "Amplifier_Operational")
-				(part "TL074")
+				(lib "cynthia")
+				(part "TL074H")
 				(description "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14")
 			)
 			(property
 				(name "Sheetname")
-				(value "04_diode_ladder_vcf")
+				(value "04_parker_steiner_vcf")
 			)
 			(property
 				(name "Sheetfile")
-				(value "04_diode_ladder_vcf.kicad_sch")
+				(value "04_parker_steiner_vcf.kicad_sch")
 			)
 			(property
 				(name "ki_keywords")
@@ -3997,9 +3239,8 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "72204947-e96d-4c5e-94ca-13fe8a59711e" "5d922299-f474-43d8-bf49-d67827d01469"
-				"caa145d0-78d2-4da4-a73d-efec2cdb20cc" "baba05e1-357e-4773-8ac1-ff35b0a8abf6"
-				"2a17e560-6a48-444f-b37e-55184a04049b"
+			(tstamps "f30fc80e-ce43-41a2-abbd-4bc1b7c7f684" "d342efef-a989-4648-abbc-2dba8e34b1ab"
+				"8bb96d19-b6f7-4e21-a645-c2bd3bc08b0f"
 			)
 			(units
 				(unit
@@ -4071,45 +3312,890 @@
 				)
 			)
 		)
+		(comp
+			(ref "D13")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(description "Diode")
+			(fields
+				(field
+					(name "Sim.Device") "D")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D")
+				(description "Diode")
+			)
+			(property
+				(name "Sim.Device")
+				(value "D")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "49f37a0c-5d50-4b10-a620-760e124ace61")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Q2")
+			(value "BCM847BS")
+			(footprint "Package_TO_SOT_SMD:SOT-363_SC-70-6")
+			(datasheet "https://assets.nexperia.com/documents/data-sheet/BCM847BS.pdf")
+			(description "100mA IC, 45V Vce, Matched Dual NPN/NPN Transistors, SOT-363")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-363_SC-70-6")
+				(field
+					(name "Datasheet") "https://assets.nexperia.com/documents/data-sheet/BCM847BS.pdf")
+				(field
+					(name "Description") "100mA IC, 45V Vce, Matched Dual NPN/NPN Transistors, SOT-363")
+			)
+			(libsource
+				(lib "cynthia")
+				(part "BCM847BS")
+				(description "100mA IC, 45V Vce, Matched Dual NPN/NPN Transistors, SOT-363")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "NPN/NPN Transistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?363*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "634cbebb-5242-4506-9630-bd11f1c9160e" "5facf97f-ac7e-479c-bdc4-636facae1142")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "1")
+						)
+					)
+				)
+				(unit
+					(name "B")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "560k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "75b7d5f2-8fe9-4511-ab1d-66a80744dd63")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "220k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "880fb018-5963-4c46-bf73-0fdca9a4b0da")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "330k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "089d9747-2058-4e49-a766-a386854496e0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R22")
+			(value "100k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "1139eb48-55c6-4766-9e21-387cde0b184d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R23")
+			(value "10k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "60aed422-bebc-4a5f-ba7a-02d1ac6f376d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R24")
+			(value "100R")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "bacb5599-af98-462e-8455-83ecc73c2cde")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R25")
+			(value "20k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "780d4952-f1d9-4430-acc5-611c60078ec6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R26")
+			(value "20k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "df16f61f-1ff4-4dc8-a9e1-e3552b0e78bd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R27")
+			(value "10k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "4a21163a-483c-4238-bbe9-87fbad3dd077")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R28")
+			(value "10k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "ebfe407f-a2b1-4564-a9f8-c19cbbdbd3f2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R29")
+			(value "100k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "e003ae4a-d9bf-4e12-83a6-e63eebabcbfe")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R30")
+			(value "100k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "65fc046b-c4ab-4970-9f77-1bdaa2535735")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP4")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_Pad_2.0x2.0mm")
+			(description "I_tail")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_Pad_2.0x2.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "I_tail")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "VCA")
+			)
+			(property
+				(name "Sheetfile")
+				(value "vca.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/VCA/")
+				(tstamps "/f7c10a92-8f14-4005-909d-aa49bea02047/")
+			)
+			(tstamps "fdb16004-30c3-4cb1-9bcd-3e79ee1c94a0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
 	)
 	(groups
 		(group
-			(name "Eurorack 10-pin header")
-			(uuid "/37c7a211-2d38-4c6c-b320-d86e1dca64bb")
-			(lib_id "cynthia:Eurorack 10-pin header")
+			(name "Eurorack Power Header")
+			(uuid "/91c088bf-be20-480b-b41b-1a771777a530")
+			(lib_id "cynthia:Eurorack Power Header")
 			(members
 				(member
-					(uuid "/f6635d7b-9874-4593-bbe4-f51fe58bd6f0")
-				)
-				(member
-					(uuid "/edcf8882-8d7f-4919-becf-b036a4b0bb38")
-				)
-				(member
-					(uuid "/0b5ada2d-b62d-4faf-ac83-6402040be36d")
-				)
-				(member
-					(uuid "/703d9ab8-1c03-41e1-a6b3-76d3a61a5d43")
-				)
-				(member
-					(uuid "/ee7051f4-e18f-4c75-a471-ed818b9842e0")
-				)
-				(member
-					(uuid "/0b34f4a6-4b65-4926-bd02-2ba9c9755e50")
-				)
-				(member
-					(uuid "/6ced661a-a388-4d8b-ba3b-95766197e14d")
-				)
-				(member
-					(uuid "/6f5aab91-dec9-443b-b595-d8333e20f8f0")
-				)
-				(member
-					(uuid "/9a2a8315-51d7-4329-91e1-c35808f41992")
+					(uuid "/c4685c25-c1dc-4178-85ec-7bc85a5352b1")
 				)
 				(member
 					(uuid "/9ecc636c-7b7d-4528-a17e-6436999a8a99")
 				)
 				(member
+					(uuid "/3d1a4769-8a36-4679-accd-2d9202ad4cf5")
+				)
+				(member
+					(uuid "/0b5ada2d-b62d-4faf-ac83-6402040be36d")
+				)
+				(member
+					(uuid "/400aa32a-c1ef-4606-aa85-2670797a7639")
+				)
+				(member
+					(uuid "/83f4b4f2-8503-4472-b237-0c008a9e337f")
+				)
+				(member
 					(uuid "/9b9d683e-ad51-4a49-8772-0288642e220b")
+				)
+				(member
+					(uuid "/65d17fcb-5325-4ea6-a51e-9b38a38e0aa5")
+				)
+				(member
+					(uuid "/6f5aab91-dec9-443b-b595-d8333e20f8f0")
+				)
+				(member
+					(uuid "/91ffda85-863e-44e9-a936-70a5813bc815")
+				)
+				(member
+					(uuid "/76451139-2229-4d08-8e5a-a5703a4b1890")
+				)
+				(member
+					(uuid "/fe7ad396-d6be-4bf4-a1fb-c0319b0046c7")
+				)
+				(member
+					(uuid "/f91fe442-1276-4db0-8d94-b573917cf59c")
+				)
+				(member
+					(uuid "/9a2a8315-51d7-4329-91e1-c35808f41992")
 				)
 			)
 		)
@@ -4117,17 +4203,17 @@
 	(variants)
 	(libparts
 		(libpart
-			(lib "")
-			(part "C_Small_1")
-			(description "Unpolarized capacitor, small symbol")
+			(lib "Connector")
+			(part "Conn_01x04_Pin")
+			(description "Generic connector, single row, 01x04, script generated")
 			(footprints
-				(fp "C_*")
+				(fp "Connector*:*_1x??_*")
 			)
 			(fields
 				(field
-					(name "Reference") "C")
+					(name "Reference") "J")
 				(field
-					(name "Value") "C_Small")
+					(name "Value") "Conn_01x04_Pin")
 				(field
 					(name "Footprint")
 				)
@@ -4135,131 +4221,43 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Unpolarized capacitor, small symbol")
+					(name "Description") "Generic connector, single row, 01x04, script generated")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "")
+					(name "Pin_1")
 					(type "passive")
 				)
 				(pin
 					(num "2")
-					(name "")
+					(name "Pin_2")
 					(type "passive")
-				)
-			)
-		)
-		(libpart
-			(lib "Amplifier_Operational")
-			(part "TL074")
-			(description "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14")
-			(docs "http://www.ti.com/lit/ds/symlink/tl071.pdf")
-			(footprints
-				(fp "SOIC*3.9x8.7mm*P1.27mm*")
-				(fp "DIP*W7.62mm*")
-				(fp "TSSOP*4.4x5mm*P0.65mm*")
-				(fp "SSOP*5.3x6.2mm*P0.65mm*")
-				(fp "MSOP*3x3mm*P0.5mm*")
-			)
-			(fields
-				(field
-					(name "Reference") "U")
-				(field
-					(name "Value") "TL074")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/tl071.pdf")
-				(field
-					(name "Description") "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "")
-					(type "output")
-				)
-				(pin
-					(num "2")
-					(name "-")
-					(type "input")
 				)
 				(pin
 					(num "3")
-					(name "+")
-					(type "input")
+					(name "Pin_3")
+					(type "passive")
 				)
 				(pin
 					(num "4")
-					(name "V+")
-					(type "power_in")
-				)
-				(pin
-					(num "5")
-					(name "+")
-					(type "input")
-				)
-				(pin
-					(num "6")
-					(name "-")
-					(type "input")
-				)
-				(pin
-					(num "7")
-					(name "")
-					(type "output")
-				)
-				(pin
-					(num "8")
-					(name "")
-					(type "output")
-				)
-				(pin
-					(num "9")
-					(name "-")
-					(type "input")
-				)
-				(pin
-					(num "10")
-					(name "+")
-					(type "input")
-				)
-				(pin
-					(num "11")
-					(name "V-")
-					(type "power_in")
-				)
-				(pin
-					(num "12")
-					(name "+")
-					(type "input")
-				)
-				(pin
-					(num "13")
-					(name "-")
-					(type "input")
-				)
-				(pin
-					(num "14")
-					(name "")
-					(type "output")
+					(name "Pin_4")
+					(type "passive")
 				)
 			)
 		)
 		(libpart
 			(lib "Connector")
-			(part "AudioJack2")
-			(description "Audio Jack, 2 Poles (Mono / TS)")
+			(part "Conn_01x05_Pin")
+			(description "Generic connector, single row, 01x05, script generated")
 			(footprints
-				(fp "Jack*")
+				(fp "Connector*:*_1x??_*")
 			)
 			(fields
 				(field
 					(name "Reference") "J")
 				(field
-					(name "Value") "AudioJack2")
+					(name "Value") "Conn_01x05_Pin")
 				(field
 					(name "Footprint")
 				)
@@ -4267,33 +4265,49 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Audio Jack, 2 Poles (Mono / TS)")
+					(name "Description") "Generic connector, single row, 01x05, script generated")
 			)
 			(pins
 				(pin
-					(num "S")
-					(name "")
+					(num "1")
+					(name "Pin_1")
 					(type "passive")
 				)
 				(pin
-					(num "T")
-					(name "")
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
 					(type "passive")
 				)
 			)
 		)
 		(libpart
-			(lib "Connector_Audio")
-			(part "AudioJack2_SwitchT")
-			(description "Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)")
+			(lib "Connector")
+			(part "TestPoint")
+			(description "test point")
 			(footprints
-				(fp "Jack*")
+				(fp "Pin*")
+				(fp "Test*")
 			)
 			(fields
 				(field
-					(name "Reference") "J")
+					(name "Reference") "TP")
 				(field
-					(name "Value") "AudioJack2_SwitchT")
+					(name "Value") "TestPoint")
 				(field
 					(name "Footprint")
 				)
@@ -4301,22 +4315,12 @@
 					(name "Datasheet")
 				)
 				(field
-					(name "Description") "Audio Jack, 2 Poles (Mono / TS), Switched T Pole (Normalling)")
+					(name "Description") "test point")
 			)
 			(pins
 				(pin
-					(num "S")
-					(name "")
-					(type "passive")
-				)
-				(pin
-					(num "T")
-					(name "")
-					(type "passive")
-				)
-				(pin
-					(num "TN")
-					(name "")
+					(num "1")
+					(name "1")
 					(type "passive")
 				)
 			)
@@ -4574,51 +4578,6 @@
 		)
 		(libpart
 			(lib "Device")
-			(part "R_Potentiometer")
-			(description "Potentiometer")
-			(footprints
-				(fp "Potentiometer*")
-			)
-			(fields
-				(field
-					(name "Reference") "RV")
-				(field
-					(name "Value") "R_Potentiometer")
-				(field
-					(name "Footprint")
-				)
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Potentiometer")
-				(field
-					(name "Sim.Device") "R")
-				(field
-					(name "Sim.Type") "POT")
-				(field
-					(name "Sim.Pins") "1=r0 2=wiper 3=r1")
-			)
-			(pins
-				(pin
-					(num "1")
-					(name "1")
-					(type "passive")
-				)
-				(pin
-					(num "2")
-					(name "2")
-					(type "passive")
-				)
-				(pin
-					(num "3")
-					(name "3")
-					(type "passive")
-				)
-			)
-		)
-		(libpart
-			(lib "Device")
 			(part "R_Potentiometer_Trim")
 			(description "Trim-potentiometer")
 			(footprints
@@ -4664,23 +4623,23 @@
 		)
 		(libpart
 			(lib "Diode")
-			(part "SS14")
-			(description "40V 1A Schottky Diode, SMA")
-			(docs "https://www.vishay.com/docs/88746/ss12.pdf")
+			(part "1N5819WS")
+			(description "40V 600mV@1A 1A SOD-323 Schottky Barrier Diodes, SOD-323")
+			(docs "https://datasheet.lcsc.com/lcsc/2204281430_Guangdong-Hottech-1N5819WS_C191023.pdf")
 			(footprints
-				(fp "D*SMA*")
+				(fp "D*SOD?323*")
 			)
 			(fields
 				(field
 					(name "Reference") "D")
 				(field
-					(name "Value") "SS14")
+					(name "Value") "1N5819WS")
 				(field
-					(name "Footprint") "Diode_SMD:D_SMA")
+					(name "Footprint") "Diode_SMD:D_SOD-323")
 				(field
-					(name "Datasheet") "https://www.vishay.com/docs/88746/ss12.pdf")
+					(name "Datasheet") "https://datasheet.lcsc.com/lcsc/2204281430_Guangdong-Hottech-1N5819WS_C191023.pdf")
 				(field
-					(name "Description") "40V 1A Schottky Diode, SMA")
+					(name "Description") "40V 600mV@1A 1A SOD-323 Schottky Barrier Diodes, SOD-323")
 			)
 			(pins
 				(pin
@@ -4696,131 +4655,160 @@
 			)
 		)
 		(libpart
-			(lib "Transistor_BJT")
-			(part "BC847")
-			(description "0.1A Ic, 45V Vce, NPN Transistor, SOT-23")
-			(docs "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657")
+			(lib "cynthia")
+			(part "BCM847BS")
+			(description "100mA IC, 45V Vce, Matched Dual NPN/NPN Transistors, SOT-363")
+			(docs "https://assets.nexperia.com/documents/data-sheet/BCM847BS.pdf")
 			(footprints
-				(fp "SOT?23*")
+				(fp "SOT?363*")
 			)
 			(fields
 				(field
 					(name "Reference") "Q")
 				(field
-					(name "Value") "BC847")
+					(name "Value") "BCM847BS")
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23")
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-363_SC-70-6")
 				(field
-					(name "Datasheet") "http://www.infineon.com/dgdl/Infineon-BC847SERIES_BC848SERIES_BC849SERIES_BC850SERIES-DS-v01_01-en.pdf?fileId=db3a304314dca389011541d4630a1657")
+					(name "Datasheet") "https://assets.nexperia.com/documents/data-sheet/BCM847BS.pdf")
 				(field
-					(name "Description") "0.1A Ic, 45V Vce, NPN Transistor, SOT-23")
-				(field
-					(name "Sim.Device") "NPN")
-				(field
-					(name "Sim.Pins") "1=B 2=E 3=C")
+					(name "Description") "100mA IC, 45V Vce, Matched Dual NPN/NPN Transistors, SOT-363")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "B")
-					(type "input")
-				)
-				(pin
-					(num "2")
-					(name "E")
+					(name "E1")
 					(type "passive")
 				)
 				(pin
+					(num "2")
+					(name "B1")
+					(type "input")
+				)
+				(pin
 					(num "3")
-					(name "C")
+					(name "C2")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "E2")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "B2")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "C1")
 					(type "passive")
 				)
 			)
 		)
 		(libpart
 			(lib "cynthia")
-			(part "switch_linear_2x4")
+			(part "TL074H")
+			(description "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14")
+			(docs "http://www.ti.com/lit/ds/symlink/tl071h.pdf")
+			(footprints
+				(fp "SOIC*3.9x8.7mm*P1.27mm*")
+				(fp "DIP*W7.62mm*")
+				(fp "TSSOP*4.4x5mm*P0.65mm*")
+				(fp "SSOP*5.3x6.2mm*P0.65mm*")
+				(fp "MSOP*3x3mm*P0.5mm*")
+			)
 			(fields
 				(field
-					(name "Reference") "SW")
+					(name "Reference") "U")
 				(field
-					(name "Value")
-				)
+					(name "Value") "TL074H")
 				(field
-					(name "Footprint") "cynthia:switch_linear_2x4")
+					(name "Footprint") "cynthia:SOIC-14_3.9x8.7mm_P1.27mm")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/tl071h.pdf")
 				(field
-					(name "Description")
-				)
+					(name "Description") "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14")
 			)
 			(pins
 				(pin
 					(num "1")
-					(name "1")
-					(type "bidirectional")
+					(name "")
+					(type "output")
 				)
 				(pin
 					(num "2")
-					(name "2")
-					(type "bidirectional")
+					(name "-")
+					(type "input")
 				)
 				(pin
 					(num "3")
-					(name "3")
-					(type "bidirectional")
+					(name "+")
+					(type "input")
 				)
 				(pin
 					(num "4")
-					(name "4")
-					(type "bidirectional")
+					(name "V+")
+					(type "power_in")
 				)
 				(pin
 					(num "5")
-					(name "5")
-					(type "bidirectional")
+					(name "+")
+					(type "input")
 				)
 				(pin
 					(num "6")
-					(name "6")
-					(type "bidirectional")
+					(name "-")
+					(type "input")
 				)
 				(pin
 					(num "7")
-					(name "7")
-					(type "bidirectional")
+					(name "")
+					(type "output")
 				)
 				(pin
 					(num "8")
-					(name "8")
-					(type "bidirectional")
+					(name "")
+					(type "output")
 				)
 				(pin
 					(num "9")
-					(name "9")
-					(type "bidirectional")
+					(name "-")
+					(type "input")
 				)
 				(pin
 					(num "10")
-					(name "10")
-					(type "bidirectional")
+					(name "+")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "V-")
+					(type "power_in")
+				)
+				(pin
+					(num "12")
+					(name "+")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "-")
+					(type "input")
+				)
+				(pin
+					(num "14")
+					(name "")
+					(type "output")
 				)
 			)
 		)
 	)
 	(libraries
 		(library
-			(logical "Amplifier_Operational")
-			(uri "${KICAD10_SYMBOL_DIR}/Amplifier_Operational.kicad_sym")
-		)
-		(library
 			(logical "Connector")
 			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
-		)
-		(library
-			(logical "Connector_Audio")
-			(uri "${KICAD10_SYMBOL_DIR}/Connector_Audio.kicad_sym")
 		)
 		(library
 			(logical "Connector_Generic")
@@ -4833,10 +4821,6 @@
 		(library
 			(logical "Diode")
 			(uri "${KICAD10_SYMBOL_DIR}/Diode.kicad_sym")
-		)
-		(library
-			(logical "Transistor_BJT")
-			(uri "${KICAD10_SYMBOL_DIR}/Transistor_BJT.kicad_sym")
 		)
 		(library
 			(logical "cynthia")
@@ -4859,19 +4843,42 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "D11")
+				(ref "D1")
 				(pin "1")
 				(pinfunction "K_1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R1")
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R10")
+				(ref "R26")
 				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -4896,14 +4903,26 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "D12")
+				(ref "D2")
 				(pin "2")
 				(pinfunction "A_2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R14")
+				(ref "J2")
 				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP3")
+				(pin "1")
+				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
@@ -4915,6 +4934,125 @@
 		)
 		(net
 			(code "3")
+			(name "/VCA/signal In")
+			(class "Default")
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R23")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "4")
+			(name "/VCA/signal out")
+			(class "Default")
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R29")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "5")
+			(name "AUDIO_OUT")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "6")
+			(name "BP")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "CUTOFF_CV")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "CUTOFF_OFFSET")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
 			(name "GND")
 			(class "Default")
 			(node
@@ -4933,11 +5071,6 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C15")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
 				(ref "C2")
 				(pin "1")
 				(pintype "passive")
@@ -4950,6 +5083,12 @@
 			(node
 				(ref "C4")
 				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D13")
+				(pin "1")
+				(pinfunction "K_1")
 				(pintype "passive")
 			)
 			(node
@@ -4990,37 +5129,36 @@
 			)
 			(node
 				(ref "J1")
-				(pin "S")
-				(pintype "passive")
-			)
-			(node
-				(ref "J1")
-				(pin "TN")
+				(pin "5")
+				(pinfunction "Pin_5_5")
 				(pintype "passive")
 			)
 			(node
 				(ref "J2")
-				(pin "S")
-				(pintype "passive")
-			)
-			(node
-				(ref "J2")
-				(pin "TN")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
 				(ref "J3")
-				(pin "S")
+				(pin "4")
+				(pinfunction "Pin_4_4")
 				(pintype "passive")
 			)
 			(node
-				(ref "Q2")
-				(pin "1")
-				(pinfunction "B_1")
+				(ref "Q1")
+				(pin "5")
+				(pinfunction "B2_5")
 				(pintype "input")
 			)
 			(node
-				(ref "R12")
+				(ref "Q2")
+				(pin "5")
+				(pinfunction "B2_5")
+				(pintype "input")
+			)
+			(node
+				(ref "R13")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -5030,22 +5168,27 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R17")
+				(ref "R24")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R30")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R19")
+				(ref "R5")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R21")
+				(ref "R6")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R7")
+				(ref "R9")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -5056,34 +5199,17 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "RV2")
-				(pin "3")
-				(pinfunction "3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "RV3")
-				(pin "3")
-				(pinfunction "3_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "RV6")
-				(pin "3")
-				(pinfunction "3_3")
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
 				(ref "U1")
-				(pin "3")
-				(pinfunction "+_3")
+				(pin "12")
+				(pinfunction "+_12")
 				(pintype "input")
 			)
-		)
-		(net
-			(code "4")
-			(name "GNDREF")
-			(class "Default")
 			(node
 				(ref "U1")
 				(pin "5")
@@ -5092,8 +5218,8 @@
 			)
 		)
 		(net
-			(code "5")
-			(name "Net-(C8-Pad2)")
+			(code "10")
+			(name "HP")
 			(class "Default")
 			(node
 				(ref "C8")
@@ -5101,25 +5227,61 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R12")
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "LP")
+			(class "Default")
+			(node
+				(ref "C7")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "SW1")
-				(pin "10")
-				(pinfunction "10_10")
-				(pintype "bidirectional")
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
 			)
 			(node
-				(ref "SW1")
-				(pin "9")
-				(pinfunction "9_9")
-				(pintype "bidirectional")
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
 			)
 		)
 		(net
-			(code "6")
+			(code "12")
+			(name "Net-(C7-Pad1)")
+			(class "Default")
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "RV2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
 			(name "Net-(C10-Pad2)")
 			(class "Default")
 			(node
@@ -5128,18 +5290,18 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R13")
+				(ref "R10")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R14")
+				(ref "R11")
 				(pin "2")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "7")
+			(code "14")
 			(name "Net-(C11-Pad2)")
 			(class "Default")
 			(node
@@ -5148,28 +5310,23 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C17")
-				(pin "1")
+				(ref "C5")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
 				(ref "C6")
-				(pin "2")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R15")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R18")
+				(ref "R14")
 				(pin "1")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "8")
+			(code "15")
 			(name "Net-(C12-Pad1)")
 			(class "Default")
 			(node
@@ -5178,38 +5335,18 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R3")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "9")
-			(name "Net-(C13-Pad1)")
-			(class "Default")
-			(node
-				(ref "C13")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R20")
+				(ref "R7")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R22")
+				(ref "R8")
 				(pin "1")
 				(pintype "passive")
 			)
-			(node
-				(ref "U1")
-				(pin "8")
-				(pintype "output")
-			)
 		)
 		(net
-			(code "10")
+			(code "16")
 			(name "Net-(C13-Pad2)")
 			(class "Default")
 			(node
@@ -5218,124 +5355,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R24")
+				(ref "R17")
 				(pin "2")
 				(pintype "passive")
-			)
-		)
-		(net
-			(code "11")
-			(name "Net-(C14-Pad1)")
-			(class "Default")
-			(node
-				(ref "C14")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R23")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "12")
-			(name "Net-(C14-Pad2)")
-			(class "Default")
-			(node
-				(ref "C14")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "RV6")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "13")
-			(name "Net-(C15-Pad1)")
-			(class "Default")
-			(node
-				(ref "C15")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R10")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R11")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "14")
-			(name "Net-(C16-Pad1)")
-			(class "Default")
-			(node
-				(ref "C16")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R11")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "RV4")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "15")
-			(name "Net-(C16-Pad2)")
-			(class "Default")
-			(node
-				(ref "C16")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R7")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "SW1")
-				(pin "5")
-				(pinfunction "5_5")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "SW1")
-				(pin "7")
-				(pinfunction "7_7")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "16")
-			(name "Net-(C17-Pad2)")
-			(class "Default")
-			(node
-				(ref "C17")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "SW1")
-				(pin "8")
-				(pinfunction "8_8")
-				(pintype "bidirectional")
 			)
 		)
 		(net
@@ -5349,60 +5371,45 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "D2")
+				(ref "H1")
 				(pin "1")
-				(pinfunction "K_1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "H1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
 				(pintype "passive")
 			)
 		)
 		(net
 			(code "18")
-			(name "Net-(D1-K)")
+			(name "Net-(D2-K)")
 			(class "Default")
 			(node
-				(ref "D1")
+				(ref "D2")
 				(pin "1")
 				(pinfunction "K_1")
 				(pintype "passive")
 			)
 			(node
-				(ref "Q1")
-				(pin "3")
-				(pinfunction "C_3")
+				(ref "H1")
+				(pin "10")
+				(pinfunction "Pin_10_10")
 				(pintype "passive")
 			)
 			(node
-				(ref "R8")
-				(pin "1")
+				(ref "H1")
+				(pin "9")
+				(pinfunction "Pin_9_9")
 				(pintype "passive")
 			)
 		)
 		(net
 			(code "19")
-			(name "Net-(D2-A)")
-			(class "Default")
-			(node
-				(ref "D2")
-				(pin "2")
-				(pinfunction "A_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "D3")
-				(pin "1")
-				(pinfunction "K_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "20")
 			(name "Net-(D3-A)")
 			(class "Default")
-			(node
-				(ref "C6")
-				(pin "1")
-				(pintype "passive")
-			)
 			(node
 				(ref "D3")
 				(pin "2")
@@ -5413,6 +5420,28 @@
 				(ref "D4")
 				(pin "1")
 				(pinfunction "K_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(D3-K)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "6")
+				(pinfunction "C1_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
 				(pintype "passive")
 			)
 		)
@@ -5438,12 +5467,7 @@
 			(name "Net-(D5-A)")
 			(class "Default")
 			(node
-				(ref "C8")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C9")
+				(ref "C5")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -5482,7 +5506,12 @@
 			(name "Net-(D7-A)")
 			(class "Default")
 			(node
-				(ref "C11")
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -5527,14 +5556,9 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "Q2")
-				(pin "3")
-				(pinfunction "C_3")
-				(pintype "passive")
-			)
-			(node
-				(ref "R16")
+				(ref "D11")
 				(pin "1")
+				(pinfunction "K_1")
 				(pintype "passive")
 			)
 		)
@@ -5542,6 +5566,11 @@
 			(code "27")
 			(name "Net-(D10-K)")
 			(class "Default")
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
 			(node
 				(ref "D10")
 				(pin "1")
@@ -5566,158 +5595,192 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "H1")
-				(pin "1")
-				(pinfunction "Pin_1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "H1")
-				(pin "2")
-				(pinfunction "Pin_2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "29")
-			(name "Net-(D12-K)")
-			(class "Default")
-			(node
 				(ref "D12")
 				(pin "1")
 				(pinfunction "K_1")
 				(pintype "passive")
 			)
-			(node
-				(ref "H1")
-				(pin "10")
-				(pinfunction "Pin_10_10")
-				(pintype "passive")
-			)
-			(node
-				(ref "H1")
-				(pin "9")
-				(pinfunction "Pin_9_9")
-				(pintype "passive")
-			)
 		)
 		(net
-			(code "30")
-			(name "Net-(J1-PadT)")
+			(code "29")
+			(name "Net-(D12-A)")
 			(class "Default")
 			(node
-				(ref "J1")
-				(pin "T")
+				(ref "D12")
+				(pin "2")
+				(pinfunction "A_2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R2")
+				(ref "Q1")
+				(pin "3")
+				(pinfunction "C2_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
 				(pin "1")
 				(pintype "passive")
 			)
 		)
 		(net
-			(code "31")
-			(name "Net-(J2-PadT)")
+			(code "30")
+			(name "Net-(D13-A)")
 			(class "Default")
 			(node
-				(ref "J2")
-				(pin "T")
+				(ref "D13")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "1")
+				(pinfunction "E1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q2")
+				(pin "4")
+				(pinfunction "E2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "Net-(Q1A-B1)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "2")
+				(pinfunction "B1_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "Net-(Q1A-E1)")
+			(class "Default")
+			(node
+				(ref "Q1")
+				(pin "1")
+				(pinfunction "E1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Q1")
+				(pin "4")
+				(pinfunction "E2_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "Net-(Q2A-B1)")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "2")
+				(pinfunction "B1_2")
+				(pintype "input")
+			)
+			(node
+				(ref "R23")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R24")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "Net-(Q2A-C1)")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "6")
+				(pinfunction "C1_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R28")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "Net-(Q2B-C2)")
+			(class "Default")
+			(node
+				(ref "Q2")
+				(pin "3")
+				(pinfunction "C2_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R26")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R27")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "Net-(R3-Pad1)")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
 				(ref "RV1")
 				(pin "1")
 				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "32")
-			(name "Net-(J3-PadT)")
-			(class "Default")
-			(node
-				(ref "J3")
-				(pin "T")
-				(pintype "passive")
-			)
-			(node
-				(ref "R26")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "33")
-			(name "Net-(Q1-B)")
-			(class "Default")
-			(node
-				(ref "Q1")
-				(pin "1")
-				(pinfunction "B_1")
-				(pintype "input")
-			)
-			(node
-				(ref "R4")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R5")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R9")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "34")
-			(name "Net-(Q1-E)")
-			(class "Default")
-			(node
-				(ref "Q1")
-				(pin "2")
-				(pinfunction "E_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "Q2")
-				(pin "2")
-				(pinfunction "E_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R13")
-				(pin "2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "35")
-			(name "Net-(R1-Pad1)")
-			(class "Default")
-			(node
-				(ref "R1")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "RV2")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "36")
-			(name "Net-(R4-Pad1)")
-			(class "Default")
-			(node
-				(ref "R4")
-				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -5729,102 +5792,48 @@
 		)
 		(net
 			(code "37")
-			(name "Net-(R5-Pad1)")
+			(name "Net-(R4-Pad2)")
 			(class "Default")
 			(node
-				(ref "R5")
-				(pin "1")
+				(ref "R4")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
 				(ref "RV2")
-				(pin "2")
-				(pinfunction "2_2")
+				(pin "1")
+				(pinfunction "1_1")
 				(pintype "passive")
 			)
 		)
 		(net
 			(code "38")
-			(name "Net-(R8-Pad2)")
+			(name "Net-(R12-Pad2)")
 			(class "Default")
 			(node
-				(ref "R8")
+				(ref "R12")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "RV4")
-				(pin "1")
-				(pinfunction "1_1")
+				(ref "RV2")
+				(pin "3")
+				(pinfunction "3_3")
 				(pintype "passive")
 			)
 		)
 		(net
 			(code "39")
-			(name "Net-(R9-Pad1)")
+			(name "Net-(R21-Pad2)")
 			(class "Default")
 			(node
-				(ref "R9")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "RV3")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "RV3")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "40")
-			(name "Net-(R16-Pad2)")
-			(class "Default")
-			(node
-				(ref "R16")
+				(ref "R21")
 				(pin "2")
 				(pintype "passive")
 			)
-			(node
-				(ref "RV4")
-				(pin "3")
-				(pinfunction "3_3")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "41")
-			(name "Net-(R22-Pad2)")
-			(class "Default")
 			(node
 				(ref "R22")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "RV5")
-				(pin "3")
-				(pinfunction "3_3")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "42")
-			(name "Net-(R25-Pad2)")
-			(class "Default")
-			(node
-				(ref "R25")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R26")
-				(pin "2")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -5834,86 +5843,37 @@
 			)
 		)
 		(net
-			(code "43")
-			(name "Net-(R27-Pad1)")
+			(code "40")
+			(name "Net-(U1A-+)")
 			(class "Default")
 			(node
-				(ref "R27")
-				(pin "1")
+				(ref "C9")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R6")
+				(ref "R13")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
 				(ref "U1")
-				(pin "1")
-				(pintype "output")
+				(pin "3")
+				(pinfunction "+_3")
+				(pintype "input")
 			)
 		)
 		(net
-			(code "44")
-			(name "Net-(R27-Pad2)")
-			(class "Default")
-			(node
-				(ref "R27")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "SW1")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "bidirectional")
-			)
-			(node
-				(ref "SW1")
-				(pin "6")
-				(pinfunction "6_6")
-				(pintype "bidirectional")
-			)
-		)
-		(net
-			(code "45")
-			(name "Net-(RV5-Pad1)")
-			(class "Default")
-			(node
-				(ref "RV5")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "RV5")
-				(pin "2")
-				(pinfunction "2_2")
-				(pintype "passive")
-			)
-			(node
-				(ref "RV6")
-				(pin "1")
-				(pinfunction "1_1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "46")
+			(code "41")
 			(name "Net-(U1A--)")
 			(class "Default")
 			(node
-				(ref "R2")
+				(ref "R15")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R3")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R6")
+				(ref "R16")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -5925,16 +5885,21 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "42")
 			(name "Net-(U1B--)")
 			(class "Default")
 			(node
-				(ref "R24")
-				(pin "1")
+				(ref "R19")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R25")
+				(ref "R20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -5946,16 +5911,16 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "43")
 			(name "Net-(U1C-+)")
 			(class "Default")
 			(node
-				(ref "C9")
-				(pin "2")
+				(ref "R27")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "R17")
+				(ref "R30")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -5967,16 +5932,16 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "44")
 			(name "Net-(U1C--)")
 			(class "Default")
 			(node
-				(ref "R19")
+				(ref "R28")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "R20")
+				(ref "R29")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -5988,33 +5953,17 @@
 			)
 		)
 		(net
-			(code "50")
-			(name "Net-(U1D-+)")
+			(code "45")
+			(name "Net-(U1D--)")
 			(class "Default")
 			(node
-				(ref "R21")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R23")
+				(ref "R17")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "U1")
-				(pin "12")
-				(pinfunction "+_12")
-				(pintype "input")
-			)
-		)
-		(net
-			(code "51")
-			(name "Net-(U1D--)")
-			(class "Default")
-			(node
 				(ref "R18")
-				(pin "2")
+				(pin "1")
 				(pintype "passive")
 			)
 			(node
@@ -6023,43 +5972,37 @@
 				(pinfunction "-_13")
 				(pintype "input")
 			)
-			(node
-				(ref "U1")
-				(pin "14")
-				(pintype "output")
-			)
 		)
 		(net
-			(code "52")
-			(name "unconnected-(SW1-Pad2)")
+			(code "46")
+			(name "RES_CV")
 			(class "Default")
 			(node
-				(ref "SW1")
+				(ref "J3")
 				(pin "2")
-				(pinfunction "2_2")
-				(pintype "bidirectional+no_connect")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "1")
+				(pintype "passive")
 			)
 		)
 		(net
-			(code "53")
-			(name "unconnected-(SW1-Pad3)")
+			(code "47")
+			(name "RES_OFFSET")
 			(class "Default")
 			(node
-				(ref "SW1")
+				(ref "J3")
 				(pin "3")
-				(pinfunction "3_3")
-				(pintype "bidirectional+no_connect")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
 			)
-		)
-		(net
-			(code "54")
-			(name "unconnected-(SW1-Pad4)")
-			(class "Default")
 			(node
-				(ref "SW1")
-				(pin "4")
-				(pinfunction "4_4")
-				(pintype "bidirectional+no_connect")
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
 			)
 		)
 	)

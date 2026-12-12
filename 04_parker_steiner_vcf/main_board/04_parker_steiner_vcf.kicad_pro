@@ -172,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -469,6 +472,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -490,7 +494,7 @@
     ]
   },
   "meta": {
-    "filename": "04_diode_ladder_vcf.kicad_pro",
+    "filename": "04_parker_steiner_vcf.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -518,8 +522,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -646,18 +650,22 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "04_diode_ladder_vcf.kicad_sch",
-        "name": "04_diode_ladder_vcf",
+        "filename": "04_parker_steiner_vcf.kicad_sch",
+        "name": "04_parker_steiner_vcf",
         "uuid": "72b1d34d-156f-4388-87df-b35f3ac787c9"
       }
     ],
-    "used_designators": "RV1-6,SW1,R1-26,J1-3,J6-7,Q1-2,U1,H1,D1-10,C1-17,100k1,#PWR1-30,#PWR48-55,#FLG1-3",
+    "used_designators": "#FLG1-7,#PWR1-55,100k1,C1-19,D1-22,H1,J1-10,Q1-2,R1-38,RV1-8,SW1,TP1-4,U1-3",
     "variants": []
   },
   "sheets": [
     [
       "72b1d34d-156f-4388-87df-b35f3ac787c9",
-      "04_diode_ladder_vcf"
+      "04_parker_steiner_vcf"
+    ],
+    [
+      "f7c10a92-8f14-4005-909d-aa49bea02047",
+      "VCA"
     ]
   ],
   "text_variables": {},

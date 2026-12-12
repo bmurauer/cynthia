@@ -170,6 +170,11 @@ Lessons from the first batch of eurorack PCBs (#05 rev1), to keep in mind for ev
   stalled at about 12Hz, drifted, and could not be tuned, because the low octaves were bent. A multimeter did
   not reveal the leak. The scope did: the triangle was lopsided at low frequencies. High-impedance nodes (timing
   capacitors, sample & hold, integrators) are the most sensitive.
+  On #02 rev1, residue on the OTA's control current node made the slowest envelopes 3x too fast (4s instead of 12s).
+- **Getting flux out from under a SOIC without removing it:** with the power off, drip IPA into the gap between chip and PCB, then
+  blow sharply into the gap to push out the dissolved flux. Wash the area with fresh IPA, blot it off the board,
+  and let it dry fully before powering up. This fixed #02. Wear eye protection, as the IPA sprays out on the other
+  side, and keep away from the hot iron.
 
 ### Bring-up
 
