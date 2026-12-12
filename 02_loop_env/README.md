@@ -13,7 +13,7 @@ Status: in use, with a rev 1.1 main board and a rev 1 control board (tag `02-rev
 | Attack and release pots | Yes |
 | Switch between gate and loop mode | Yes |
 | Linear and exponential curve | Yes, as a continuous SHAPE pot instead of a switch |
-| Slowest attack/release around 5s | Yes |
+| Slowest attack/release around 5s | Yes, about 12s each (measured in loop mode, linear) |
 | Inaudibly fast attack | About 1ms (simulated) |
 | Nice to have: CV for attack and release | Yes |
 | Nice to have: decay, sustain | No |
@@ -181,7 +181,24 @@ Built 2026-12-04, PCB U2–U4 and control U1 are TL072H (the breadboard used non
 |---|---|---|
 | Loop mode stalls: one cycle, then output 0V. U2 pin 3 at −130mV | U2A lower threshold below 0V with the TL072H's near-rail swing (see Logic) | R10 150k → 180k (rev 1.1). Loop mode verified at both SHAPE ends and with #05 |
 | Gate mode, time pots fast: rests at 0V, holds 5.1V (LEVEL CCW) / 10.4V (LEVEL CW) at both SHAPE ends | as designed (sim: 5.1 / 10.1V) | |
-| Gate mode, attack CW: after ~5s of gate 4.4V (linear) / 2.3V (exp) at LEVEL CCW, i.e. still ramping. Earlier "longest time ≈2s" was a pot-direction mix-up | slow end looks ~3× faster than sim (14.5s to 8V at LEVEL CW), never timed on the scope | none: slow enough in use (requirement is ~5s), closed 2026-12-08 |
+| Gate mode, attack CW: after ~5s of gate 4.4V (linear) / 2.3V (exp) at LEVEL CCW, i.e. still ramping. Earlier "longest time ≈2s" was a pot-direction mix-up | slow end ~3-5× faster than sim, caused by flux residue (see [Build Notes](#build-notes)) | main board cleaned with IPA 2026-12-08: slowest loops went from ~4s to ~12s |
+
+### Build Notes
+**Clean the flux from under U1 and around Q2/Q3 (main board).** At the slowest setting, I_ABC is only ~20-30nA, so a tiny leak
+into that node (U1 pin 16, Q2/Q3 pin 6, at about -10V) shortens the slow times. On the rev 1 build it was roughly 76nA
+(estimated from the simulation). Cleaning fixed it, see "Soldering" in the top-level README for the method.
+
+Loop mode, SHAPE CW (linear), measured 2026-12-08:
+
+| ATTACK / RELEASE | Simulated | Before cleaning | After cleaning |
+|---|---|---|---|
+| CW / CCW | 14s (±11.5V rails), 19s (±11.8V) | ~4s | ~12s |
+| CCW / CW | 14s (±11.5V rails), 19s (±11.8V) | ~4s | ~12s |
+| CCW / CCW | 475Hz | 475-500Hz | not measured |
+
+- The slow end depends strongly on rails, temperature and resistor tolerances, so 12s is within the expected spread.
+- How the leak was found: BASE_ATTACK (TP3) was correct at +297mV, and the fast end was correct, so the converter voltage and C11
+  were fine. Both directions were equally fast, which ruled out a leak from +12V into C11 (it would slow the release).
 
 ### Revisions
 Major revisions are new PCBs (new Gerbers, silkscreen revision). Minor revisions only change parts or values on
