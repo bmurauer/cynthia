@@ -1,12 +1,12 @@
 # #01: AS3340 VCO
 
-Status: rev 1 (tag `01-rev1`) built as drawn and in use, see `STATUS.md`.
+Status: rev 1.1 (tag `01-rev1.1`, main board reworked from rev 1) in use, see `STATUS.md` and [Revisions](#revisions).
 
 This design is based on the [design from Eddy Bergman](https://www.eddybergman.com/2020/01/synthesizer-build-part-18-really-good.html), which is based on a DigiSound 80 VCO.
 
 I have made the following modifications to it:
 
- - I have included a switch (MODE) that adds a larger capacitor, allowing for mad slow LFO action. The 820pF timing capacitor (C17) is soldered permanently next to the AS3340; in LFO mode the switch adds the 1uF film capacitor (C14) in parallel. This keeps the timing node short in VCO mode instead of routing it through the board-to-board header and the switch twice.
+ - I have included a switch (MODE) that adds a larger capacitor, allowing for mad slow LFO action. The 820pF timing capacitor (C17) is soldered permanently next to the AS3340; in LFO mode the switch adds the 15nF film capacitor (C14) in parallel. This keeps the timing node short in VCO mode instead of routing it through the board-to-board header and the switch twice.
  - the output stages are modified so that the VCO roughly produces -5V/+5V outputs (instead of 0/+10V).
  - the design includes a sine wave output. This is based on Eddy Bergmans Triangle to Sine converter.
  - the sine converter has a distortion trimmer (RV9) and a symmetry trimmer (RV10), and uses a matched transistor pair (BCM847BS, Q2) so the trimmed symmetry doesn't drift as the module warms up. There is no separate triangle-centering trimmer; small DC offsets on the triangle are compensated by RV10.
@@ -34,7 +34,7 @@ They connect via a 10-pin header (control J6 ↔ main J1: rails, PWM, outputs) a
 | RV4 | PWM CV LVL | Attenuates PWM CV IN |
 | RV5 | FM CV LVL | Attenuates FM IN |
 | SW1 | SYNC MODE | See below |
-| SW2 | MODE | VCO / LFO. LFO mode is about 1200x slower (1uF + 820pF instead of 820pF) |
+| SW2 | MODE | VCO / LFO. LFO mode is about 19x slower (15nF + 820pF instead of 820pF): from vibrato speed at the fast end to cycles of about 20s at the slow end (no CV) |
 | SW3 | RESET | Manual reset, in parallel with RESET IN |
 
 The SYNC MODE switch is a 4-position switch that selects one of the following SYNC modes:
@@ -117,3 +117,11 @@ All jacks are on the control board. All of them were checked on the finished rev
 | J10 | TRI OUT | audio or CV | +/-5V | Works as designed (no values recorded) | Inverted compared to TP4. 1k in series |
 | J11 | SINE OUT | audio or CV | +/-5V | Works as designed (no values recorded) | Shaped from TRI. 1k in series |
 
+## Revisions
+Major revisions are new PCBs (new Gerbers, silkscreen revision). Minor revisions only change parts or values on
+the same PCB; existing boards are reworked and marked by hand. See "Releasing a board revision" in the top-level README.
+
+| Rev | Tag | Boards | Changes | Existing boards |
+|---|---|---|---|---|
+| 1 | `01-rev1` | main, control | first PCBs | |
+| 1.1 | `01-rev1.1` | main (control stays rev 1), same Gerbers as rev 1 | C14 1uF → 15nF. With 1uF the LFO was too slow: the fastest setting without CV was about 5s per cycle, the slowest several minutes | rework: replace C14, write "1.1" next to the silkscreen revision |

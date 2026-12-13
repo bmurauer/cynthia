@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "/home/benjamin/git/cynthia/01_as3340_vco/main_board/01_main_board.kicad_sch")
-		(date "2026-11-22T17:28:17")
+		(date "2026-12-13T12:28:52")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
@@ -11,8 +11,8 @@
 			(title_block
 				(title "#01: AS3340 VCO - Main Board")
 				(company "Benjamin Murauer")
-				(rev "1")
-				(date "2026-11-03")
+				(rev "1.1")
+				(date "2026-12-13")
 				(source "01_main_board.kicad_sch")
 				(comment
 					(number "1")
@@ -770,7 +770,7 @@
 		)
 		(comp
 			(ref "C14")
-			(value "1uF")
+			(value "15nF")
 			(footprint "Capacitor_THT:C_Rect_L9.0mm_W5.1mm_P7.50mm_MKT")
 			(description "Film")
 			(fields
@@ -5519,8 +5519,8 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d0334a9b-802f-4471-9548-f23fafc9183f" "8c2460f0-6f08-4bc8-9bd3-4acf39d7b47a"
-				"c8077d6c-651e-4d62-806a-0f10eb109719" "605c3425-3151-4426-b837-2558c49a49df"
+			(tstamps "8c2460f0-6f08-4bc8-9bd3-4acf39d7b47a" "c8077d6c-651e-4d62-806a-0f10eb109719"
+				"d0334a9b-802f-4471-9548-f23fafc9183f" "605c3425-3151-4426-b837-2558c49a49df"
 				"44135a64-421a-4195-8f08-ef25bf8c3098"
 			)
 			(units
@@ -5632,8 +5632,8 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "79eb84ba-63ab-4043-a079-c81bcab7180e" "5b831ab9-3f54-45a0-bbb7-f542d1e27009"
-				"72811143-38f8-4716-8a29-cbcca6f909ba" "de53cb7e-aa98-4080-af6a-5591d5342063"
+			(tstamps "de53cb7e-aa98-4080-af6a-5591d5342063" "79eb84ba-63ab-4043-a079-c81bcab7180e"
+				"72811143-38f8-4716-8a29-cbcca6f909ba" "5b831ab9-3f54-45a0-bbb7-f542d1e27009"
 				"57217c4f-b1c9-4d0e-9d73-b295c361cc9e"
 			)
 			(units
@@ -5810,22 +5810,16 @@
 			(lib_id "cynthia:Eurorack Power Header")
 			(members
 				(member
-					(uuid "/f91fe442-1276-4db0-8d94-b573917cf59c")
+					(uuid "/fe7ad396-d6be-4bf4-a1fb-c0319b0046c7")
 				)
 				(member
-					(uuid "/3d1a4769-8a36-4679-accd-2d9202ad4cf5")
+					(uuid "/f91fe442-1276-4db0-8d94-b573917cf59c")
 				)
 				(member
 					(uuid "/c4685c25-c1dc-4178-85ec-7bc85a5352b1")
 				)
 				(member
-					(uuid "/9a2a8315-51d7-4329-91e1-c35808f41992")
-				)
-				(member
-					(uuid "/83f4b4f2-8503-4472-b237-0c008a9e337f")
-				)
-				(member
-					(uuid "/9b9d683e-ad51-4a49-8772-0288642e220b")
+					(uuid "/9ecc636c-7b7d-4528-a17e-6436999a8a99")
 				)
 				(member
 					(uuid "/6f5aab91-dec9-443b-b595-d8333e20f8f0")
@@ -5834,10 +5828,16 @@
 					(uuid "/76451139-2229-4d08-8e5a-a5703a4b1890")
 				)
 				(member
-					(uuid "/91ffda85-863e-44e9-a936-70a5813bc815")
+					(uuid "/83f4b4f2-8503-4472-b237-0c008a9e337f")
 				)
 				(member
-					(uuid "/fe7ad396-d6be-4bf4-a1fb-c0319b0046c7")
+					(uuid "/3d1a4769-8a36-4679-accd-2d9202ad4cf5")
+				)
+				(member
+					(uuid "/400aa32a-c1ef-4606-aa85-2670797a7639")
+				)
+				(member
+					(uuid "/91ffda85-863e-44e9-a936-70a5813bc815")
 				)
 				(member
 					(uuid "/0b5ada2d-b62d-4faf-ac83-6402040be36d")
@@ -5846,10 +5846,10 @@
 					(uuid "/65d17fcb-5325-4ea6-a51e-9b38a38e0aa5")
 				)
 				(member
-					(uuid "/400aa32a-c1ef-4606-aa85-2670797a7639")
+					(uuid "/9b9d683e-ad51-4a49-8772-0288642e220b")
 				)
 				(member
-					(uuid "/9ecc636c-7b7d-4528-a17e-6436999a8a99")
+					(uuid "/9a2a8315-51d7-4329-91e1-c35808f41992")
 				)
 			)
 		)
