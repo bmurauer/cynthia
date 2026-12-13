@@ -3,7 +3,8 @@
 Stereo output module: takes two eurorack-level signals and provides impedance-balanced 6.35mm line outputs and a
 3.5mm headphone output with a volume control.
 
-Status: rev 1 PCBs ordered (tag `06-rev1`), not built yet. The panel will be designed once the PCBs have arrived. See `STATUS.md`.
+Status: rev 1 (tag `06-rev1`) built, panel fitted, in use. Built as drawn except U2, see
+[Assembly note](#assembly-note-u2-in-ssop8). See `STATUS.md`.
 
 ## I/O Specification
 
@@ -13,16 +14,16 @@ Fill in the "Design" columns before building; fill in the "As-Built" columns aft
 
 | Ref | Label | Signal Type (Design) | Expected Behavior / Range (Design) | Measured Behavior / Range (As-Built) | Notes |
 |-----|-------|-----------------------|--------------------------------------|-----------------------------------------|-------|
-| J1 | Input Left | | | | Front board. Grounded when unplugged. AC-coupled, 100k input impedance. |
-| J3 | Input Right | | | | Front board. Normalled to J1, so a plug in J1 alone feeds both channels. AC-coupled, 100k input impedance. |
+| J1 | Input Left | | | Works as designed (no values recorded) | Front board. Grounded when unplugged. AC-coupled, 100k input impedance. |
+| J3 | Input Right | | | Works as designed (no values recorded) | Front board. Normalled to J1, so a plug in J1 alone feeds both channels. AC-coupled, 100k input impedance. |
 
 ### Outputs
 
 | Ref | Label | Signal Type (Design) | Expected Behavior / Range (Design) | Measured Behavior / Range (As-Built) | Notes |
 |-----|-------|-----------------------|--------------------------------------|-----------------------------------------|-------|
-| J2 | Line Out Left | | | | Back board. 6.35mm TRS, impedance-balanced. Level fixed or set by RV1, selected by JP3. |
-| J5 | Line Out Right | | | | Back board. 6.35mm TRS, impedance-balanced. Level fixed or set by RV1, selected by JP3. |
-| J4 | Headphones Out | | | | Front board. 3.5mm TRS, tip = left, ring = right. Level set by RV1. |
+| J2 | Line Out Left | | | Works as designed (no values recorded) | Back board. 6.35mm TRS, impedance-balanced. Level fixed or set by RV1, selected by JP3. |
+| J5 | Line Out Right | | | Works as designed (no values recorded) | Back board. 6.35mm TRS, impedance-balanced. Level fixed or set by RV1, selected by JP3. |
+| J4 | Headphones Out | | | Works as designed (no values recorded) | Front board. 3.5mm TRS, tip = left, ring = right. Level set by RV1. |
 
 ## Circuit
 
@@ -80,6 +81,19 @@ front board, sockets on the front of the back board.
 Only the back board has reverse-polarity protection and bulk capacitors. The front board gets its power through
 header B, so the rails should also be measured there during bring-up. The back board has test points for bring-up
 next to U3: TP1 (+12V), TP3 (-12V) and the loop TP2 (GND) for the scope's ground clip.
+
+### Assembly note: U2 in SSOP8
+
+U2's footprint is SOIC-8 with a 1.27mm pitch, which fits the NJM4556AM (DMP8). The first build accidentally used the
+NJM4556AV (SSOP8, 0.65mm pitch). It was fitted this way and works:
+
+1. Bend up the four outer legs (pins 1, 4, 5 and 8).
+2. Solder the four inner legs (pins 2, 3, 6 and 7) straight onto their pads. They only just reach, but they give
+   good joints.
+3. Bridge each bent-up leg to its pad with a short piece of wire.
+
+The pinout is the same in both packages. Pins 4 (V-) and 8 (V+) are both on bridged legs, so check them for
+continuity and for shorts to their neighbours before powering up. For future builds, order the NJM4556AM.
 
 ## Mechanics
 

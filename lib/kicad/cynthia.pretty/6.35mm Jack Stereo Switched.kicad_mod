@@ -3,36 +3,12 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(property "Reference" "REF**"
-		(at 0 3 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "5e555298-d5c6-4bdd-b815-1bd518e440ac")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-		)
-	)
-	(property "Value" "Untitled"
-		(at 12 3 0)
-		(unlocked yes)
-		(layer "F.SilkS")
-		(uuid "55a3dbf4-d9ad-4d4d-9f77-c06690429b5a")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
 	(property "Datasheet" ""
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2c280f56-45d8-45af-869a-edfdc230e9d3")
+		(uuid "3e028841-2553-415a-9f68-ee360613aca3")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "97ce7086-bdbf-4d4b-8adf-eefe8c456bb6")
+		(uuid "25c05e8d-35a8-462e-9225-54d5db3c015a")
 		(effects
 			(font
 				(size 1 1)
@@ -53,11 +29,46 @@
 			)
 		)
 	)
+	(property "Value" "Untitled"
+		(at 5 10.030684 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "7031ee8c-7a35-4649-a25e-ecc28ef67702")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Reference" "REF**"
+		(at -7 10 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6822e6aa-f31e-43bb-9ce3-85b648bd0c76")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 1.6 -2.7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "ee7f1ef8-052a-4cc7-8a97-35f6a14d58f0")
+	)
 	(fp_poly
 		(pts
-			(xy -2.031769 2.031769) (xy 14.994158 1.994158) (xy 15 -10.5) (xy 10.5 -15) (xy -1.983537 -14.983537)
+			(xy -9.031769 9.031769) (xy 7.994158 8.994158) (xy 8 -3.5) (xy 3.5 -8) (xy -8.983537 -7.983537)
 		)
 		(stroke
 			(width 0.1)
@@ -65,47 +76,47 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "7c99cd7b-3e8b-4a47-864c-6f70219991f2")
+		(uuid "9dd8d20a-a24e-4a92-bda1-6f3d40b00ca3")
 	)
 	(pad "R" thru_hole oval
-		(at 0 -7 90)
+		(at -7 0 90)
 		(size 4 2.2)
 		(drill oval 2.5 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "a2db2ae0-77eb-4cb2-98c6-06f0902eb33a")
+		(uuid "6e8887fe-e052-4493-9e1b-2069e4630b5b")
 	)
 	(pad "RN" thru_hole oval
-		(at 4 -13)
+		(at -3 -6)
 		(size 4 2.2)
 		(drill oval 2.5 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "c68f55ae-f57e-41f6-8b5f-28310a22984b")
+		(uuid "d099ea30-6035-4fb4-9bcd-c2051094061e")
 	)
 	(pad "S" thru_hole oval
-		(at 11 -11 134)
+		(at 4 -4 134)
 		(size 4 2.2)
 		(drill oval 2.5 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "b9225766-bd1e-46ee-b1a6-6e784b859b91")
+		(uuid "82f6176b-763f-41a2-aa2d-2adce5fe07a2")
 	)
 	(pad "T" thru_hole oval
-		(at 7 0)
+		(at 0 7)
 		(size 4 2.2)
 		(drill oval 2.5 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "4de0d252-3d45-4807-b014-3d4f7b16fa4d")
+		(uuid "987d7a22-44f2-4b0d-a26a-602dfa181bbf")
 	)
 	(pad "TN" thru_hole oval
-		(at 13 -4 90)
+		(at 6 3 90)
 		(size 4 2.2)
 		(drill oval 2.5 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "2e747ab7-8545-4ab3-98f3-80b2e6ce19d1")
+		(uuid "7f3dd434-3438-4893-8a06-40dfa4728b95")
 	)
 	(embedded_fonts no)
 	(model "/home/benjamin/git/cynthia/lib/kicad/3d_models/6.35_mm_jack_socket_5_pins.step"

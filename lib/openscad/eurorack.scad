@@ -4,6 +4,7 @@ mountHoleOffset=7.5;
 mountHoleGap=5.08;
 mountHoleDiameter = 3.0;
 jackHoleDiameter = 6.5;
+jackThickHoleDiameter = 9.6;
 ledHoleDiameter = 5;
 pushButtonHoleDiameter = 7.5;
 potHoleDiameter = 7.5;
@@ -86,6 +87,10 @@ module pot(x, y) {
 
 module jack(x, y){
   punchHole(x, y, jackHoleDiameter);
+}
+
+module jackThick(x, y){
+  punchHole(x, y, jackThickHoleDiameter);
 }
 
 module panel(width) {
