@@ -4,7 +4,7 @@ A multimode filter (low-pass, band-pass, high-pass, all-pass) after Nyle Steiner
 (`Steiner-improved-sch.gif`), with voltage-controlled resonance added. 2-pole (12dB/oct), self-oscillates at
 high resonance.
 
-Status: breadboarded, PCB layout of rev 1 done (main board and control board), see `STATUS.md`.
+Status: breadboarded, rev 1 PCBs (main board and control board) ordered on 2026-12-29, see `STATUS.md`.
 
 ## Controls
 

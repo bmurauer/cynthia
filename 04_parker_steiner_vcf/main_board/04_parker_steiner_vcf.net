@@ -2,8 +2,8 @@
 	(version "E")
 	(design
 		(source "/home/benjamin/git/cynthia/04_parker_steiner_vcf/main_board/04_parker_steiner_vcf.kicad_sch")
-		(date "2026-12-12T20:44:00")
-		(tool "Eeschema 10.0.8")
+		(date "2026-12-29T19:36:44")
+		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
 			(name "/")
@@ -926,26 +926,26 @@
 		)
 		(comp
 			(ref "D3")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
 			(fields
 				(field
 					(name "Sim.Device") "D")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
-					(name "Description") "Diode")
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
+				(lib "Diode")
+				(part "1N4148W")
+				(description "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(property
 				(name "Sim.Device")
@@ -969,7 +969,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?123*")
 			)
 			(sheetpath
 				(names "/")
@@ -992,26 +992,26 @@
 		)
 		(comp
 			(ref "D4")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
 			(fields
 				(field
 					(name "Sim.Device") "D")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
-					(name "Description") "Diode")
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
+				(lib "Diode")
+				(part "1N4148W")
+				(description "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(property
 				(name "Sim.Device")
@@ -1035,7 +1035,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?123*")
 			)
 			(sheetpath
 				(names "/")
@@ -1058,26 +1058,26 @@
 		)
 		(comp
 			(ref "D5")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
 			(fields
 				(field
 					(name "Sim.Device") "D")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
-					(name "Description") "Diode")
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
+				(lib "Diode")
+				(part "1N4148W")
+				(description "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(property
 				(name "Sim.Device")
@@ -1101,7 +1101,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?123*")
 			)
 			(sheetpath
 				(names "/")
@@ -1124,26 +1124,26 @@
 		)
 		(comp
 			(ref "D6")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
 			(fields
 				(field
 					(name "Sim.Device") "D")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
-					(name "Description") "Diode")
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
+				(lib "Diode")
+				(part "1N4148W")
+				(description "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(property
 				(name "Sim.Device")
@@ -1167,7 +1167,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?123*")
 			)
 			(sheetpath
 				(names "/")
@@ -1190,26 +1190,26 @@
 		)
 		(comp
 			(ref "D7")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
 			(fields
 				(field
 					(name "Sim.Device") "D")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
-					(name "Description") "Diode")
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
+				(lib "Diode")
+				(part "1N4148W")
+				(description "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(property
 				(name "Sim.Device")
@@ -1233,7 +1233,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?123*")
 			)
 			(sheetpath
 				(names "/")
@@ -1256,26 +1256,26 @@
 		)
 		(comp
 			(ref "D8")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
 			(fields
 				(field
 					(name "Sim.Device") "D")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
-					(name "Description") "Diode")
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
+				(lib "Diode")
+				(part "1N4148W")
+				(description "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(property
 				(name "Sim.Device")
@@ -1299,7 +1299,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?123*")
 			)
 			(sheetpath
 				(names "/")
@@ -1322,26 +1322,26 @@
 		)
 		(comp
 			(ref "D9")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
 			(fields
 				(field
 					(name "Sim.Device") "D")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
-					(name "Description") "Diode")
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
+				(lib "Diode")
+				(part "1N4148W")
+				(description "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(property
 				(name "Sim.Device")
@@ -1365,7 +1365,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?123*")
 			)
 			(sheetpath
 				(names "/")
@@ -1388,26 +1388,26 @@
 		)
 		(comp
 			(ref "D10")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
 			(fields
 				(field
 					(name "Sim.Device") "D")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
-					(name "Description") "Diode")
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
+				(lib "Diode")
+				(part "1N4148W")
+				(description "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(property
 				(name "Sim.Device")
@@ -1431,7 +1431,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?123*")
 			)
 			(sheetpath
 				(names "/")
@@ -1454,26 +1454,26 @@
 		)
 		(comp
 			(ref "D11")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
 			(fields
 				(field
 					(name "Sim.Device") "D")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
-					(name "Description") "Diode")
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
+				(lib "Diode")
+				(part "1N4148W")
+				(description "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(property
 				(name "Sim.Device")
@@ -1497,7 +1497,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?123*")
 			)
 			(sheetpath
 				(names "/")
@@ -1520,26 +1520,26 @@
 		)
 		(comp
 			(ref "D12")
-			(value "1N4148WS")
-			(footprint "Diode_SMD:D_SOD-323_HandSoldering")
-			(description "Diode")
+			(value "1N4148W")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
 			(fields
 				(field
 					(name "Sim.Device") "D")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-323_HandSoldering")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
-					(name "Description") "Diode")
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "D")
-				(description "Diode")
+				(lib "Diode")
+				(part "1N4148W")
+				(description "75V 0.15A Fast Switching Diode, SOD-123")
 			)
 			(property
 				(name "Sim.Device")
@@ -1563,7 +1563,7 @@
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+				(value "D*SOD?123*")
 			)
 			(sheetpath
 				(names "/")
@@ -3239,7 +3239,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "f30fc80e-ce43-41a2-abbd-4bc1b7c7f684" "d342efef-a989-4648-abbc-2dba8e34b1ab"
+			(tstamps "d342efef-a989-4648-abbc-2dba8e34b1ab" "f30fc80e-ce43-41a2-abbd-4bc1b7c7f684"
 				"8bb96d19-b6f7-4e21-a645-c2bd3bc08b0f"
 			)
 			(units
@@ -3316,6 +3316,7 @@
 			(ref "D13")
 			(value "1N4148W")
 			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://www.vishay.com/docs/85748/1n4148w.pdf")
 			(description "Diode")
 			(fields
 				(field
@@ -3325,8 +3326,7 @@
 				(field
 					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
 				(field
 					(name "Description") "Diode")
 			)
@@ -4159,31 +4159,16 @@
 					(uuid "/c4685c25-c1dc-4178-85ec-7bc85a5352b1")
 				)
 				(member
+					(uuid "/f91fe442-1276-4db0-8d94-b573917cf59c")
+				)
+				(member
 					(uuid "/9ecc636c-7b7d-4528-a17e-6436999a8a99")
-				)
-				(member
-					(uuid "/3d1a4769-8a36-4679-accd-2d9202ad4cf5")
-				)
-				(member
-					(uuid "/0b5ada2d-b62d-4faf-ac83-6402040be36d")
-				)
-				(member
-					(uuid "/400aa32a-c1ef-4606-aa85-2670797a7639")
-				)
-				(member
-					(uuid "/83f4b4f2-8503-4472-b237-0c008a9e337f")
 				)
 				(member
 					(uuid "/9b9d683e-ad51-4a49-8772-0288642e220b")
 				)
 				(member
-					(uuid "/65d17fcb-5325-4ea6-a51e-9b38a38e0aa5")
-				)
-				(member
-					(uuid "/6f5aab91-dec9-443b-b595-d8333e20f8f0")
-				)
-				(member
-					(uuid "/91ffda85-863e-44e9-a936-70a5813bc815")
+					(uuid "/400aa32a-c1ef-4606-aa85-2670797a7639")
 				)
 				(member
 					(uuid "/76451139-2229-4d08-8e5a-a5703a4b1890")
@@ -4192,7 +4177,22 @@
 					(uuid "/fe7ad396-d6be-4bf4-a1fb-c0319b0046c7")
 				)
 				(member
-					(uuid "/f91fe442-1276-4db0-8d94-b573917cf59c")
+					(uuid "/83f4b4f2-8503-4472-b237-0c008a9e337f")
+				)
+				(member
+					(uuid "/0b5ada2d-b62d-4faf-ac83-6402040be36d")
+				)
+				(member
+					(uuid "/6f5aab91-dec9-443b-b595-d8333e20f8f0")
+				)
+				(member
+					(uuid "/91ffda85-863e-44e9-a936-70a5813bc815")
+				)
+				(member
+					(uuid "/65d17fcb-5325-4ea6-a51e-9b38a38e0aa5")
+				)
+				(member
+					(uuid "/3d1a4769-8a36-4679-accd-2d9202ad4cf5")
 				)
 				(member
 					(uuid "/9a2a8315-51d7-4329-91e1-c35808f41992")
@@ -4617,6 +4617,43 @@
 				(pin
 					(num "3")
 					(name "3")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Diode")
+			(part "1N4148W")
+			(description "75V 0.15A Fast Switching Diode, SOD-123")
+			(docs "https://www.vishay.com/docs/85748/1n4148w.pdf")
+			(footprints
+				(fp "D*SOD?123*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "1N4148W")
+				(field
+					(name "Footprint") "Diode_SMD:D_SOD-123")
+				(field
+					(name "Datasheet") "https://www.vishay.com/docs/85748/1n4148w.pdf")
+				(field
+					(name "Description") "75V 0.15A Fast Switching Diode, SOD-123")
+				(field
+					(name "Sim.Device") "D")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
 					(type "passive")
 				)
 			)
