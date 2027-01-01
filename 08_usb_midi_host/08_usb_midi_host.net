@@ -2,17 +2,17 @@
 	(version "E")
 	(design
 		(source "/home/benjamin/git/cynthia/08_usb_midi_host/08_usb_midi_host.kicad_sch")
-		(date "2026-12-31T00:03:25")
+		(date "2027-01-01T21:00:39")
 		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
 			(name "/")
 			(tstamps "/")
 			(title_block
-				(title)
-				(company)
-				(rev)
-				(date)
+				(title "#08: USB to TRS MIDI")
+				(company "Benjamin Murauer")
+				(rev "1")
+				(date "2027-01-01")
 				(source "08_usb_midi_host.kicad_sch")
 				(comment
 					(number "1")
@@ -224,6 +224,168 @@
 		)
 		(comp
 			(ref "C1")
+			(value "100nF")
+			(footprint "cynthia:C SMD 0805")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:C SMD 0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "08_usb_midi_host.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d33c1215-18d3-4b89-a91f-c90fb6e91541")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "120uF")
+			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+			(description "Polarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "08_usb_midi_host.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "55a0c677-15da-4265-ac6d-17cb7a755a74")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "100nF")
+			(footprint "cynthia:C SMD 0805")
+			(description "Unpolarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:C SMD 0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "08_usb_midi_host.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8f9e243d-c92b-47d2-ab13-3f7ad1e226a3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
 			(value "22uF")
 			(footprint "cynthia:CP_Radial_D6.3mm_P2.50mm")
 			(description "Polarized capacitor, small US symbol")
@@ -283,7 +445,7 @@
 			)
 		)
 		(comp
-			(ref "C2")
+			(ref "C5")
 			(value "100nF")
 			(footprint "cynthia:C SMD 0805")
 			(description "Unpolarized capacitor")
@@ -337,115 +499,7 @@
 			)
 		)
 		(comp
-			(ref "C3")
-			(value "120uF")
-			(footprint "Capacitor_THT:CP_Radial_D14.0mm_P7.50mm")
-			(description "Polarized capacitor")
-			(fields
-				(field
-					(name "Footprint") "Capacitor_THT:CP_Radial_D14.0mm_P7.50mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Polarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C_Polarized")
-				(description "Polarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "08_usb_midi_host.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "CP_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "55a0c677-15da-4265-ac6d-17cb7a755a74")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C4")
-			(value "100nF")
-			(footprint "cynthia:C SMD 0805")
-			(description "Unpolarized capacitor")
-			(fields
-				(field
-					(name "Footprint") "cynthia:C SMD 0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Unpolarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "08_usb_midi_host.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "8f9e243d-c92b-47d2-ab13-3f7ad1e226a3")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C5")
+			(ref "C6")
 			(value "100nF")
 			(footprint "cynthia:C SMD 0805")
 			(description "Unpolarized capacitor")
@@ -499,23 +553,23 @@
 			)
 		)
 		(comp
-			(ref "C6")
-			(value "100nF")
-			(footprint "cynthia:C SMD 0805")
-			(description "Unpolarized capacitor")
+			(ref "D1")
+			(value "1N5819HW-7-F")
+			(footprint "Diode_SMD:D_SOD-123")
+			(datasheet "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0011437026/DIOD-S-A0011683586-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6")
+			(description "40V 600mV@1A 1A SOD-123 Schottky Barrier Diodes, SOD-123")
 			(fields
 				(field
-					(name "Footprint") "cynthia:C SMD 0805")
+					(name "Footprint") "Diode_SMD:D_SOD-123")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0011437026/DIOD-S-A0011683586-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6")
 				(field
-					(name "Description") "Unpolarized capacitor")
+					(name "Description") "40V 600mV@1A 1A SOD-123 Schottky Barrier Diodes, SOD-123")
 			)
 			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
+				(lib "Diode")
+				(part "1N5819WS")
+				(description "40V 600mV@1A 1A SOD-323 Schottky Barrier Diodes, SOD-323")
 			)
 			(property
 				(name "Sheetname")
@@ -527,17 +581,17 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "cap capacitor")
+				(value "diode Schottky")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "C_*")
+				(value "D*SOD?323*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "d33c1215-18d3-4b89-a91f-c90fb6e91541")
+			(tstamps "63a6a59d-e5df-4ece-b260-872da5ee44c3")
 			(units
 				(unit
 					(name "A")
@@ -553,7 +607,7 @@
 			)
 		)
 		(comp
-			(ref "D1")
+			(ref "D2")
 			(value "LED")
 			(footprint "LED_THT:LED_D5.0mm")
 			(description "MIDI ACTIVITY")
@@ -613,7 +667,7 @@
 			)
 		)
 		(comp
-			(ref "D2")
+			(ref "D3")
 			(value "LED")
 			(footprint "LED_THT:LED_D5.0mm")
 			(description "ERROR")
@@ -673,23 +727,23 @@
 			)
 		)
 		(comp
-			(ref "D3")
-			(value "1N5819HW-7-F")
-			(footprint "Diode_SMD:D_SOD-123")
-			(datasheet "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0011437026/DIOD-S-A0011683586-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6")
-			(description "40V 600mV@1A 1A SOD-123 Schottky Barrier Diodes, SOD-123")
+			(ref "H1")
+			(value "MountingHole")
+			(footprint "MountingHole:MountingHole_3.2mm_M3")
+			(description "Mounting Hole without connection")
 			(fields
 				(field
-					(name "Footprint") "Diode_SMD:D_SOD-123")
+					(name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
 				(field
-					(name "Datasheet") "https://4donline.ihs.com/images/VipMasterIC/IC/DIOD/DIOD-S-A0011437026/DIOD-S-A0011683586-1.pdf?hkey=CECEF36DEECDED6468708AAF2E19C0C6")
+					(name "Datasheet")
+				)
 				(field
-					(name "Description") "40V 600mV@1A 1A SOD-123 Schottky Barrier Diodes, SOD-123")
+					(name "Description") "Mounting Hole without connection")
 			)
 			(libsource
-				(lib "Diode")
-				(part "1N5819WS")
-				(description "40V 600mV@1A 1A SOD-323 Schottky Barrier Diodes, SOD-323")
+				(lib "Mechanical")
+				(part "MountingHole")
+				(description "Mounting Hole without connection")
 			)
 			(property
 				(name "Sheetname")
@@ -700,35 +754,31 @@
 				(value "08_usb_midi_host.kicad_sch")
 			)
 			(property
+				(name "exclude_from_bom")
+			)
+			(property
 				(name "ki_keywords")
-				(value "diode Schottky")
+				(value "mounting hole")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "D*SOD?323*")
+				(value "MountingHole*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "63a6a59d-e5df-4ece-b260-872da5ee44c3")
+			(tstamps "2adbe36e-3ae6-4516-ad02-4327dd9c32b1")
 			(units
 				(unit
 					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
+					(pins)
 				)
 			)
 		)
 		(comp
 			(ref "IC1")
-			(value "74HCT1G126GW")
+			(value "74HCT1G126GV")
 			(footprint "Package_TO_SOT_SMD:SOT-23-5")
 			(datasheet "https://assets.nexperia.com/documents/data-sheet/74HC_HCT1G126.pdf")
 			(fields
@@ -845,66 +895,9 @@
 			)
 		)
 		(comp
-			(ref "J3")
-			(value "AudioJack3")
-			(footprint "cynthia:3.5mm jack stereo round")
-			(description "Audio Jack, 3 Poles (Stereo / TRS)")
-			(fields
-				(field
-					(name "Footprint") "cynthia:3.5mm jack stereo round")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Audio Jack, 3 Poles (Stereo / TRS)")
-			)
-			(libsource
-				(lib "Connector_Audio")
-				(part "AudioJack3")
-				(description "Audio Jack, 3 Poles (Stereo / TRS)")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "08_usb_midi_host.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "audio jack receptacle stereo headphones phones TRS connector")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Jack*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "774429fc-f7c7-4fd7-acd2-d5c925a02517")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "S")
-						)
-						(pin
-							(num "R")
-						)
-						(pin
-							(num "T")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "J4")
+			(ref "J2")
 			(value "Eurorack_Power_16pin_Shrouded")
-			(footprint "PCM_4ms_Connector:Pins_2x08_2.54mm_TH_EuroPower_Shrouded")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 			(description "Header, Male Pins, 2*8, spacing 2.54mm, straight pin, shrouded and keyed")
 			(fields
 				(field
@@ -914,7 +907,7 @@
 				(field
 					(name "Part Number") "LL1007-1 (2*8 HITEMP)")
 				(field
-					(name "Footprint") "PCM_4ms_Connector:Pins_2x08_2.54mm_TH_EuroPower_Shrouded")
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical")
 				(field
 					(name "Datasheet")
 				)
@@ -1016,8 +1009,65 @@
 			)
 		)
 		(comp
-			(ref "R2")
-			(value "220R")
+			(ref "J3")
+			(value "AudioJack3")
+			(footprint "cynthia:3.5mm stereo rotated")
+			(description "Audio Jack, 3 Poles (Stereo / TRS)")
+			(fields
+				(field
+					(name "Footprint") "cynthia:3.5mm stereo rotated")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Audio Jack, 3 Poles (Stereo / TRS)")
+			)
+			(libsource
+				(lib "Connector_Audio")
+				(part "AudioJack3")
+				(description "Audio Jack, 3 Poles (Stereo / TRS)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "08_usb_midi_host.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "audio jack receptacle stereo headphones phones TRS connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Jack*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "774429fc-f7c7-4fd7-acd2-d5c925a02517")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "S")
+						)
+						(pin
+							(num "R")
+						)
+						(pin
+							(num "T")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "100k")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
 			(fields
@@ -1054,7 +1104,7 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "9ae65734-46d9-4412-b7b7-4f0287e00511")
+			(tstamps "19dc7530-ef2b-4962-8f23-b0e6540612d2")
 			(units
 				(unit
 					(name "A")
@@ -1070,7 +1120,7 @@
 			)
 		)
 		(comp
-			(ref "R3")
+			(ref "R2")
 			(value "22R")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
@@ -1124,7 +1174,7 @@
 			)
 		)
 		(comp
-			(ref "R4")
+			(ref "R3")
 			(value "22R")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
@@ -1163,6 +1213,60 @@
 				(tstamps "/")
 			)
 			(tstamps "9be47265-8eac-4ae3-9e5e-c0c1bd94a968")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10k")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "08_usb_midi_host.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "3ad39699-8a7f-4e3a-9e89-7402c678a1db")
 			(units
 				(unit
 					(name "A")
@@ -1330,114 +1434,6 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "3ad39699-8a7f-4e3a-9e89-7402c678a1db")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R8")
-			(value "220R")
-			(footprint "cynthia:R SMD  0805")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "08_usb_midi_host.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "1396b9aa-5123-4ca4-bf2f-909eb2a00f52")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "R9")
-			(value "10k")
-			(footprint "cynthia:R SMD  0805")
-			(description "Resistor")
-			(fields
-				(field
-					(name "Footprint") "cynthia:R SMD  0805")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Resistor")
-			)
-			(libsource
-				(lib "Device")
-				(part "R")
-				(description "Resistor")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "08_usb_midi_host.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "R res resistor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "R_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
 			(tstamps "15e65893-bb2b-41db-9ccf-08038d3ceecf")
 			(units
 				(unit
@@ -1454,7 +1450,7 @@
 			)
 		)
 		(comp
-			(ref "R10")
+			(ref "R8")
 			(value "2.2k")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
@@ -1508,7 +1504,7 @@
 			)
 		)
 		(comp
-			(ref "R11")
+			(ref "R9")
 			(value "1k")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
@@ -1562,8 +1558,8 @@
 			)
 		)
 		(comp
-			(ref "R12")
-			(value "100k")
+			(ref "R10")
+			(value "220R")
 			(footprint "cynthia:R SMD  0805")
 			(description "Resistor")
 			(fields
@@ -1600,7 +1596,61 @@
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "19dc7530-ef2b-4962-8f23-b0e6540612d2")
+			(tstamps "1396b9aa-5123-4ca4-bf2f-909eb2a00f52")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "220R")
+			(footprint "cynthia:R SMD  0805")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "cynthia:R SMD  0805")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "08_usb_midi_host.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9ae65734-46d9-4412-b7b7-4f0287e00511")
 			(units
 				(unit
 					(name "A")
@@ -1618,164 +1668,11 @@
 		(comp
 			(ref "TP1")
 			(value "TestPoint")
-			(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
+			(footprint "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm")
 			(description "test point")
 			(fields
 				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "08_usb_midi_host.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "83f4b4f2-8503-4472-b237-0c008a9e337f")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP2")
-			(value "TestPoint")
-			(footprint "TestPoint:TestPoint_Loop_D3.80mm_Drill2.5mm")
-			(description "test point")
-			(fields
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Loop_D3.80mm_Drill2.5mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "08_usb_midi_host.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "f91fe442-1276-4db0-8d94-b573917cf59c")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP3")
-			(value "TestPoint")
-			(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
-			(description "test point")
-			(fields
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "test point")
-			)
-			(libsource
-				(lib "Connector")
-				(part "TestPoint")
-				(description "test point")
-			)
-			(property
-				(name "Sheetname")
-				(value "Root")
-			)
-			(property
-				(name "Sheetfile")
-				(value "08_usb_midi_host.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "test point tp")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "Pin* Test*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "a62dabac-70eb-4fde-83ea-a4a81e47fa2f")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "TP4")
-			(value "TestPoint")
-			(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm")
-			(description "test point")
-			(fields
-				(field
-					(name "Footprint") "TestPoint:TestPoint_Pad_1.0x1.0mm")
+					(name "Footprint") "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm")
 				(field
 					(name "Datasheet")
 				)
@@ -1820,23 +1717,23 @@
 			)
 		)
 		(comp
-			(ref "U1")
-			(value "TPS2051CDBV")
-			(footprint "Package_TO_SOT_SMD:SOT-23-5")
-			(datasheet "https://www.ti.com/lit/ds/symlink/tps2051c.pdf")
-			(description "0.5A Current limited power switch, single channel, output discharge, reverse blocking, SOT-23-5")
+			(ref "TP2")
+			(value "TestPoint")
+			(footprint "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm")
+			(description "test point")
 			(fields
 				(field
-					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+					(name "Footprint") "TestPoint:TestPoint_THTPad_1.5x1.5mm_Drill0.7mm")
 				(field
-					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps2051c.pdf")
+					(name "Datasheet")
+				)
 				(field
-					(name "Description") "0.5A Current limited power switch, single channel, output discharge, reverse blocking, SOT-23-5")
+					(name "Description") "test point")
 			)
 			(libsource
-				(lib "Power_Management")
-				(part "TPS2051CDBV")
-				(description "0.5A Current limited power switch, single channel, output discharge, reverse blocking, SOT-23-5")
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
 			)
 			(property
 				(name "Sheetname")
@@ -1848,42 +1745,30 @@
 			)
 			(property
 				(name "ki_keywords")
-				(value "Limit USB Active High")
+				(value "test point tp")
 			)
 			(property
 				(name "ki_fp_filters")
-				(value "SOT?23*")
+				(value "Pin* Test*")
 			)
 			(sheetpath
 				(names "/")
 				(tstamps "/")
 			)
-			(tstamps "0fec6270-83ec-4e71-b66d-2443c572593f")
+			(tstamps "83f4b4f2-8503-4472-b237-0c008a9e337f")
 			(units
 				(unit
 					(name "A")
 					(pins
 						(pin
-							(num "5")
-						)
-						(pin
-							(num "4")
-						)
-						(pin
-							(num "2")
-						)
-						(pin
 							(num "1")
-						)
-						(pin
-							(num "3")
 						)
 					)
 				)
 			)
 		)
 		(comp
-			(ref "U2")
+			(ref "U1")
 			(value "USBLC6-2SC6")
 			(footprint "Package_TO_SOT_SMD:SOT-23-6")
 			(datasheet "https://www.st.com/resource/en/datasheet/usblc6-2.pdf")
@@ -1943,6 +1828,69 @@
 						)
 						(pin
 							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "TPS2051CDBV")
+			(footprint "Package_TO_SOT_SMD:SOT-23-5")
+			(datasheet "https://www.ti.com/lit/ds/symlink/tps2051c.pdf")
+			(description "0.5A Current limited power switch, single channel, output discharge, reverse blocking, SOT-23-5")
+			(fields
+				(field
+					(name "Footprint") "Package_TO_SOT_SMD:SOT-23-5")
+				(field
+					(name "Datasheet") "https://www.ti.com/lit/ds/symlink/tps2051c.pdf")
+				(field
+					(name "Description") "0.5A Current limited power switch, single channel, output discharge, reverse blocking, SOT-23-5")
+			)
+			(libsource
+				(lib "Power_Management")
+				(part "TPS2051CDBV")
+				(description "0.5A Current limited power switch, single channel, output discharge, reverse blocking, SOT-23-5")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "08_usb_midi_host.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Limit USB Active High")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "SOT?23*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0fec6270-83ec-4e71-b66d-2443c572593f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
 						)
 					)
 				)
@@ -2502,6 +2450,28 @@
 			)
 		)
 		(libpart
+			(lib "Mechanical")
+			(part "MountingHole")
+			(description "Mounting Hole without connection")
+			(footprints
+				(fp "MountingHole*")
+			)
+			(fields
+				(field
+					(name "Reference") "H")
+				(field
+					(name "Value") "MountingHole")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Mounting Hole without connection")
+			)
+		)
+		(libpart
 			(lib "PCM_4ms_Connector")
 			(part "Eurorack_Power_16pin_Shrouded")
 			(description "Header, Male Pins, 2*8, spacing 2.54mm, straight pin, shrouded and keyed")
@@ -2784,6 +2754,10 @@
 			(uri "${KICAD10_SYMBOL_DIR}/MCU_Module.kicad_sym")
 		)
 		(library
+			(logical "Mechanical")
+			(uri "${KICAD10_SYMBOL_DIR}/Mechanical.kicad_sym")
+		)
+		(library
 			(logical "PCM_4ms_Connector")
 			(uri "${KICAD10_3RD_PARTY}/symbols/com_github_4ms_4ms-kicad-lib/4ms_Connector.kicad_sym")
 		)
@@ -2812,19 +2786,13 @@
 				(pintype "power_out")
 			)
 			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
 				(ref "R7")
 				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R9")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "TP3")
-				(pin "1")
-				(pinfunction "1_1")
 				(pintype "passive")
 			)
 		)
@@ -2838,7 +2806,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "C5")
+				(ref "C4")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -2848,7 +2816,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "D3")
+				(ref "D1")
 				(pin "2")
 				(pinfunction "A_2")
 				(pintype "passive")
@@ -2866,24 +2834,24 @@
 				(pintype "power_in")
 			)
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "5")
 				(pinfunction "+12V_5")
 				(pintype "passive")
 			)
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "6")
 				(pinfunction "P6_6")
 				(pintype "passive")
 			)
 			(node
-				(ref "R2")
+				(ref "R11")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "TP1")
+				(ref "TP2")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
@@ -2891,14 +2859,14 @@
 			(node
 				(ref "U1")
 				(pin "5")
-				(pinfunction "IN_5")
-				(pintype "power_in")
+				(pinfunction "VBUS_5")
+				(pintype "passive")
 			)
 			(node
 				(ref "U2")
 				(pin "5")
-				(pinfunction "VBUS_5")
-				(pintype "passive")
+				(pinfunction "IN_5")
+				(pintype "power_in")
 			)
 		)
 		(net
@@ -2996,58 +2964,48 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "J3")
-				(pin "S")
-				(pintype "passive")
-			)
-			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "10")
 				(pinfunction "GND_10")
 				(pintype "passive")
 			)
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "11")
 				(pinfunction "GND_11")
 				(pintype "passive")
 			)
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "12")
 				(pinfunction "GND_12")
 				(pintype "passive")
 			)
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "13")
 				(pinfunction "-12_13")
 				(pintype "passive")
 			)
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "14")
 				(pinfunction "-12V_14")
 				(pintype "passive")
 			)
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "9")
 				(pinfunction "GND_9")
 				(pintype "passive")
 			)
 			(node
-				(ref "R10")
-				(pin "2")
+				(ref "J3")
+				(pin "S")
 				(pintype "passive")
 			)
 			(node
-				(ref "R11")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "R12")
+				(ref "R1")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -3062,22 +3020,26 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "TP2")
-				(pin "1")
-				(pinfunction "1_1")
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "2")
 				(pintype "passive")
 			)
 			(node
 				(ref "U1")
 				(pin "2")
 				(pinfunction "GND_2")
-				(pintype "power_in")
+				(pintype "passive")
 			)
 			(node
 				(ref "U2")
 				(pin "2")
 				(pinfunction "GND_2")
-				(pintype "passive")
+				(pintype "power_in")
 			)
 		)
 		(net
@@ -3091,7 +3053,7 @@
 				(pintype "bidirectional")
 			)
 			(node
-				(ref "D1")
+				(ref "D2")
 				(pin "2")
 				(pinfunction "A_2")
 				(pintype "passive")
@@ -3108,7 +3070,7 @@
 				(pintype "bidirectional")
 			)
 			(node
-				(ref "D2")
+				(ref "D3")
 				(pin "2")
 				(pinfunction "A_2")
 				(pintype "passive")
@@ -3131,7 +3093,7 @@
 				(pintype "input")
 			)
 			(node
-				(ref "R9")
+				(ref "R7")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -3147,12 +3109,12 @@
 				(pintype "power_in")
 			)
 			(node
-				(ref "C2")
+				(ref "C5")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "D3")
+				(ref "D1")
 				(pin "1")
 				(pinfunction "K_1")
 				(pintype "passive")
@@ -3160,22 +3122,6 @@
 		)
 		(net
 			(code "8")
-			(name "Net-(D1-K)")
-			(class "Default")
-			(node
-				(ref "D1")
-				(pin "1")
-				(pinfunction "K_1")
-				(pintype "passive")
-			)
-			(node
-				(ref "R10")
-				(pin "1")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "9")
 			(name "Net-(D2-K)")
 			(class "Default")
 			(node
@@ -3185,7 +3131,23 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R11")
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(D3-K)")
+			(class "Default")
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -3201,7 +3163,7 @@
 				(pintype "output")
 			)
 			(node
-				(ref "R8")
+				(ref "R10")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -3217,7 +3179,7 @@
 				(pintype "bidirectional")
 			)
 			(node
-				(ref "U2")
+				(ref "U1")
 				(pin "1")
 				(pinfunction "I/O1_1")
 				(pintype "passive")
@@ -3234,7 +3196,7 @@
 				(pintype "bidirectional")
 			)
 			(node
-				(ref "U2")
+				(ref "U1")
 				(pin "3")
 				(pinfunction "I/O2_3")
 				(pintype "passive")
@@ -3250,7 +3212,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R2")
+				(ref "R11")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -3265,13 +3227,29 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "R8")
+				(ref "R10")
 				(pin "2")
 				(pintype "passive")
 			)
 		)
 		(net
 			(code "15")
+			(name "Net-(R2-Pad1)")
+			(class "Default")
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "I/O1_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
 			(name "Net-(R3-Pad1)")
 			(class "Default")
 			(node
@@ -3280,23 +3258,7 @@
 				(pintype "passive")
 			)
 			(node
-				(ref "U2")
-				(pin "6")
-				(pinfunction "I/O1_6")
-				(pintype "passive")
-			)
-		)
-		(net
-			(code "16")
-			(name "Net-(R4-Pad1)")
-			(class "Default")
-			(node
-				(ref "R4")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U2")
+				(ref "U1")
 				(pin "4")
 				(pinfunction "I/O2_4")
 				(pintype "passive")
@@ -3313,7 +3275,7 @@
 				(pintype "bidirectional")
 			)
 			(node
-				(ref "R3")
+				(ref "R2")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -3334,7 +3296,7 @@
 				(pintype "bidirectional")
 			)
 			(node
-				(ref "R4")
+				(ref "R3")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -3355,12 +3317,12 @@
 				(pintype "bidirectional")
 			)
 			(node
-				(ref "R12")
+				(ref "R1")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "U1")
+				(ref "U2")
 				(pin "4")
 				(pinfunction "EN_4")
 				(pintype "input")
@@ -3377,12 +3339,12 @@
 				(pintype "bidirectional")
 			)
 			(node
-				(ref "R7")
+				(ref "R4")
 				(pin "2")
 				(pintype "passive")
 			)
 			(node
-				(ref "U1")
+				(ref "U2")
 				(pin "3")
 				(pinfunction "~{FLT}_3")
 				(pintype "open_collector")
@@ -3393,12 +3355,12 @@
 			(name "USB_POW")
 			(class "Default")
 			(node
-				(ref "C3")
+				(ref "C2")
 				(pin "1")
 				(pintype "passive")
 			)
 			(node
-				(ref "C4")
+				(ref "C3")
 				(pin "1")
 				(pintype "passive")
 			)
@@ -3409,13 +3371,13 @@
 				(pintype "power_in")
 			)
 			(node
-				(ref "TP4")
+				(ref "TP1")
 				(pin "1")
 				(pinfunction "1_1")
 				(pintype "passive")
 			)
 			(node
-				(ref "U1")
+				(ref "U2")
 				(pin "1")
 				(pinfunction "OUT_1")
 				(pintype "power_out")
@@ -3687,10 +3649,10 @@
 		)
 		(net
 			(code "46")
-			(name "unconnected-(J4-+12V-Pad8)")
+			(name "unconnected-(J2-+12V-Pad8)")
 			(class "Default")
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "8")
 				(pinfunction "+12V_8")
 				(pintype "passive+no_connect")
@@ -3698,10 +3660,10 @@
 		)
 		(net
 			(code "47")
-			(name "unconnected-(J4--12V-Pad15)")
+			(name "unconnected-(J2--12V-Pad15)")
 			(class "Default")
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "15")
 				(pinfunction "-12V_15")
 				(pintype "passive+no_connect")
@@ -3709,10 +3671,10 @@
 		)
 		(net
 			(code "48")
-			(name "unconnected-(J4-12V-Pad7)")
+			(name "unconnected-(J2-12V-Pad7)")
 			(class "Default")
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "7")
 				(pinfunction "12V_7")
 				(pintype "passive+no_connect")
@@ -3720,10 +3682,10 @@
 		)
 		(net
 			(code "49")
-			(name "unconnected-(J4-P1-Pad1)")
+			(name "unconnected-(J2-P1-Pad1)")
 			(class "Default")
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "1")
 				(pinfunction "P1_1")
 				(pintype "passive+no_connect")
@@ -3731,10 +3693,10 @@
 		)
 		(net
 			(code "50")
-			(name "unconnected-(J4-P2-Pad2)")
+			(name "unconnected-(J2-P2-Pad2)")
 			(class "Default")
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "2")
 				(pinfunction "P2_2")
 				(pintype "passive+no_connect")
@@ -3742,10 +3704,10 @@
 		)
 		(net
 			(code "51")
-			(name "unconnected-(J4-P3-Pad3)")
+			(name "unconnected-(J2-P3-Pad3)")
 			(class "Default")
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "3")
 				(pinfunction "P3_3")
 				(pintype "passive+no_connect")
@@ -3753,10 +3715,10 @@
 		)
 		(net
 			(code "52")
-			(name "unconnected-(J4-P4-Pad4)")
+			(name "unconnected-(J2-P4-Pad4)")
 			(class "Default")
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "4")
 				(pinfunction "P4_4")
 				(pintype "passive+no_connect")
@@ -3764,10 +3726,10 @@
 		)
 		(net
 			(code "53")
-			(name "unconnected-(J4-P16-Pad16)")
+			(name "unconnected-(J2-P16-Pad16)")
 			(class "Default")
 			(node
-				(ref "J4")
+				(ref "J2")
 				(pin "16")
 				(pinfunction "P16_16")
 				(pintype "passive+no_connect")

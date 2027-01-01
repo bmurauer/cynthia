@@ -1,0 +1,33 @@
+% Breadboard-only MIDI output: one NPN replaces IC1 (74HCT1G126).
+% R11, R10, R7 follow 08_usb_midi_host.net; Q and Rb are not in the schematic.
+% Render: tools/render_tikz.sh 08_usb_midi_host/drawings/tikz/breadboard_midi_out.tex
+\documentclass[border=8pt]{standalone}
+\usepackage[RPvoltages]{circuitikz}
+\usetikzlibrary{backgrounds,calc}
+\ctikzset{resistors/scale=0.8, capacitors/scale=0.8, diodes/scale=0.7}
+\begin{document}
+\begin{circuitikz}[font=\sffamily\small, show background rectangle,
+                   background rectangle/.style={fill=white}]
+  \tikzset{pin/.style={font=\sffamily\scriptsize, text=gray}}
+  \node[npn] (q) at (5,2) {};
+  \node[right] at (5.1,2) {Q (NPN)};
+  % base
+  \draw (q.B) to[R, l_=Rb 4.7\,k$\Omega$] (1.5,2) -- (1.5,3) node[vcc]{+3.3\,V};
+  \node[pin, left] at (1.5,2.7) {Pico pin 36};
+  % emitter / GPIO
+  \draw (q.E) -- (5,0) coordinate (e) to[short, *-o] (0,0) node[left]{GPIO4 (TX)};
+  \node[pin, below] at (0.1,-0.1) {Pico pin 6};
+  \draw (e) to[R, l_=R7 10\,k$\Omega$] (8.5,0) -- (8.5,0.5) node[vcc]{+3.3\,V};
+  % collector to tip
+  \draw (q.C) -- (5,3.5) to[R, l=R10 220\,$\Omega$, -o] (10,3.5) node[right]{Tip};
+  % ring
+  \draw (5,5.3) node[vcc]{+5\,V} -- (5,5) to[R, l=R11 220\,$\Omega$, -o] (10,5) node[right]{Ring};
+  \node[pin, left] at (4.8,5.3) {Pico pin 40 (VBUS)};
+  % sleeve
+  \draw (10,2) node[right]{Sleeve} to[short, o-] (9.2,2) node[ground]{};
+  \node[align=left, font=\sffamily\scriptsize, anchor=north west] at (0,-1)
+    {GPIO4 low: Q on, tip pulled low, loop current flows (MIDI 0).\\
+     GPIO4 high: base and emitter both at 3.3\,V, Q off, no current (MIDI 1 / idle).\\
+     Breadboard only. Q and Rb replace IC1 and are not in the schematic.};
+\end{circuitikz}
+\end{document}

@@ -9,13 +9,13 @@
 
 // Pin mapping, taken from 08_usb_midi_host.net:
 //
-//   GPIO0  USB_D+    - to J1 via R3 and U2
-//   GPIO1  USB_D-    - to J1 via R4 and U2, always D+ + 1 for Pico-PIO-USB
-//   GPIO2  LED1      - D1 (MIDI), high = on
-//   GPIO3  LED2      - D2 (ERROR), high = on
+//   GPIO0  USB_D+    - to J1 via R2 and U1
+//   GPIO1  USB_D-    - to J1 via R3 and U1, always D+ + 1 for Pico-PIO-USB
+//   GPIO2  LED1      - D2 (MIDI), high = on
+//   GPIO3  LED2      - D3 (ERROR), high = on
 //   GPIO4  MIDI_OUT  - UART1 TX (Serial2), to the 74HCT1G126 buffer (IC1)
-//   GPIO5  USB_EN    - VBUS switch U1, high = on, 100k pull-down (R12)
-//   GPIO6  USB_FLT   - VBUS switch U1, open drain, low = fault
+//   GPIO5  USB_EN    - VBUS switch U2, high = on, 100k pull-down (R1)
+//   GPIO6  USB_FLT   - VBUS switch U2, open drain, low = fault
 constexpr uint8_t kPinUsbDp = 0;
 constexpr uint8_t kPinLedMidi = 2;
 constexpr uint8_t kPinLedError = 3;
@@ -192,7 +192,7 @@ bool isUnrecognised() {
 }
 
 // Off in normal use, blinking on a VBUS fault, steady for an unrecognised
-// device. U1 limits the current by itself, so a fault is only reported here.
+// device. U2 limits the current by itself, so a fault is only reported here.
 void updateErrorLed() {
   const bool fault = vbusOn && digitalRead(kPinVbusFault) == LOW;
   if (fault && !faultActive) faultCount++;
@@ -309,8 +309,8 @@ void pollConsole() {
 void setup() {
   pinMode(kPinVbusEnable, OUTPUT);
   setVbus(false);
-  // U1's fault output has a 10k pull-up on the PCB (R7). The internal one is
-  // for the breadboard, where U1 is missing and the pin is open.
+  // U2's fault output has a 10k pull-up on the PCB (R4). The internal one is
+  // for the breadboard, where U2 is missing and the pin is open.
   pinMode(kPinVbusFault, INPUT_PULLUP);
   pinMode(kPinLedMidi, OUTPUT);
   pinMode(kPinLedError, OUTPUT);
