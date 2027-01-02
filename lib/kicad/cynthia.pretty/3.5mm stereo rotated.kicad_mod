@@ -1,0 +1,144 @@
+(footprint "3.5mm stereo rotated"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 8.382 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cfe21302-6018-4fe2-bdf0-a7c214d61da7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Val**"
+		(at 4.064 8.382 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "df9b4dfd-b3ee-4713-86ec-fb6982f0de9c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "47eb91d4-93e5-4bff-a6c6-8ba41134c2a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Desc**"
+		(at 6 -6.3 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "86934baf-cf08-43a6-8fe7-a09ebace8ce7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -6 -5.5)
+		(end 6 5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "e5709a79-0e42-48fa-8ad6-32caa6766cd5")
+	)
+	(fp_rect
+		(start -2.5 5.5)
+		(end 2.5 7.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "9061943f-372b-4d91-b11a-5a2c001f41ef")
+	)
+	(fp_rect
+		(start -6 -5.5)
+		(end 6 5.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "da9a9a4f-69a4-4b00-a133-0d2dd145be8d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4002bf15-3256-4292-a9bb-40050312f3a1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "R" thru_hole roundrect
+		(at -5 -2.5 90)
+		(size 3 1.7)
+		(drill oval 2 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.5)
+		(uuid "28c26792-5550-4428-bcda-ded2b038c257")
+	)
+	(pad "S" thru_hole roundrect
+		(at 0 2.5)
+		(size 3 1.7)
+		(drill oval 2 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.5)
+		(uuid "7b3acae8-5754-46dd-bf86-6ce0b444768a")
+	)
+	(pad "T" thru_hole roundrect
+		(at 5 -2.5 90)
+		(size 3 1.7)
+		(drill oval 2 0.7)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.5)
+		(uuid "ae1d8677-d9c1-4d23-90d4-5cc67ce832fe")
+	)
+	(embedded_fonts no)
+	(model "/home/benjamin/git/cynthia/lib/kicad/3d_models/stereo 3.5mm jack rotated-Body.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
