@@ -111,14 +111,15 @@ Why this part suits the design:
 
 Design notes for layout:
 
-- **I_FLH margin - checked against the datasheet, comfortable.** The loop delivers
-  only about (5V - 1.7V) / (220R sender + 220R receiver) = 7.5mA, against a part
+- **I_FHL margin - checked against the datasheet, sufficient.** A standard 5V sender
+  has 2x 220R, and the receiver adds 100R (R1 to R3 on conductor_controls). The loop
+  delivers about (5V - 1.7V) / (440R + 100R) = 6.1mA, against a part
   characterised at I_F = 10mA for the quoted propagation delays. The Recommended
   Operating Conditions table gives the actually relevant numbers: input on-state
   current 6-15mA, and worst-case guaranteed threshold current (I_FHL, max) 5.0mA.
-  The loop's 7.5mA sits inside the recommended range and clears the worst-case
-  threshold with ~50% margin. The receiver-side resistor does not need to drop to
-  ~100R.
+  The loop's 6.1mA sits just inside the recommended range and clears the worst-case
+  threshold with ~20% margin. Keep the receiver-side resistors at 100R: the usual
+  220R would leave only about 5mA.
 - **Pull-up**: 2.2k-4.7k rather than 10k. At MIDI rates 10k is harmless (~300ns
   rise against a 32us bit) but it is a high-impedance node in a case full of
   switching supplies.
